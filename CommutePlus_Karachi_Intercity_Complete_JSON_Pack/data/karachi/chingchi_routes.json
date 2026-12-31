@@ -1,0 +1,396 @@
+[
+  {
+    "route_id": "qingqi_z1",
+    "route_code": "Z1",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "Z1",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "gulistan_coach_overlap",
+    "associated_unstructured_bus_routes": [
+      "Gulistan Coach"
+    ],
+    "mapped_landmarks": [
+      "Civil Hospital",
+      "Mazar-e-Quaid",
+      "Hassan Square",
+      "NIPA",
+      "Millennium Mall",
+      "Pehlawan Goth",
+      "Safoora",
+      "Abdullah Shah Ghazi Mazar",
+      "Sultan Masjid",
+      "Korangi Crossing"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_ma",
+    "route_code": "MA",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "MA",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "gulistan_coach_overlap",
+    "associated_unstructured_bus_routes": [
+      "Gulistan Coach"
+    ],
+    "mapped_landmarks": [
+      "Civil Hospital",
+      "Mazar-e-Quaid",
+      "Hassan Square",
+      "NIPA",
+      "Millennium Mall",
+      "Pehlawan Goth",
+      "Safoora",
+      "Abdullah Shah Ghazi Mazar",
+      "Sultan Masjid",
+      "Korangi Crossing"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_gs",
+    "route_code": "GS",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "GS",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4L_and_4J_overlap",
+    "associated_unstructured_bus_routes": [
+      "4L",
+      "4J"
+    ],
+    "mapped_landmarks": [
+      "Tower",
+      "Gurumandir",
+      "Teen Hatti",
+      "Karimabad",
+      "Sohrab Goth",
+      "Sachal Mor",
+      "New Sabzi Mandi",
+      "Nagan Chowrangi",
+      "KDA",
+      "Eid Gah Nazimabad",
+      "Liaquatabad",
+      "Gul Plaza",
+      "Light House"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_s7",
+    "route_code": "S7",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "S7",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4L_overlap",
+    "associated_unstructured_bus_routes": [
+      "4L"
+    ],
+    "mapped_landmarks": [
+      "Tower",
+      "Gurumandir",
+      "Teen Hatti",
+      "Karimabad",
+      "Sohrab Goth",
+      "Sachal Mor",
+      "New Sabzi Mandi"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_2d",
+    "route_code": "2D",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "2D",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4L_overlap",
+    "associated_unstructured_bus_routes": [
+      "4L"
+    ],
+    "mapped_landmarks": [
+      "Tower",
+      "Gurumandir",
+      "Teen Hatti",
+      "Karimabad",
+      "Sohrab Goth",
+      "Sachal Mor",
+      "New Sabzi Mandi"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_8",
+    "route_code": "8",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "8",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4L_overlap",
+    "associated_unstructured_bus_routes": [
+      "4L"
+    ],
+    "mapped_landmarks": [
+      "Tower",
+      "Gurumandir",
+      "Teen Hatti",
+      "Karimabad",
+      "Sohrab Goth",
+      "Sachal Mor",
+      "New Sabzi Mandi"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_f12",
+    "route_code": "F12",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "F12",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4L_overlap",
+    "associated_unstructured_bus_routes": [
+      "4L"
+    ],
+    "mapped_landmarks": [
+      "Tower",
+      "Gurumandir",
+      "Teen Hatti",
+      "Karimabad",
+      "Sohrab Goth",
+      "Sachal Mor",
+      "New Sabzi Mandi"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_v1",
+    "route_code": "V1",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "V1",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4L_and_4J_overlap",
+    "associated_unstructured_bus_routes": [
+      "4L",
+      "4J"
+    ],
+    "mapped_landmarks": [
+      "Tower",
+      "Gurumandir",
+      "Teen Hatti",
+      "Karimabad",
+      "Sohrab Goth",
+      "Sachal Mor",
+      "New Sabzi Mandi",
+      "Nagan Chowrangi",
+      "KDA",
+      "Eid Gah Nazimabad",
+      "Liaquatabad",
+      "Gul Plaza",
+      "Light House"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_w1",
+    "route_code": "W1",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "W1",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4J_overlap",
+    "associated_unstructured_bus_routes": [
+      "4J"
+    ],
+    "mapped_landmarks": [
+      "Nagan Chowrangi",
+      "KDA",
+      "Eid Gah Nazimabad",
+      "Liaquatabad",
+      "Gurumandir",
+      "Gul Plaza",
+      "Light House"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_t11",
+    "route_code": "T11",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "T11",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4J_overlap",
+    "associated_unstructured_bus_routes": [
+      "4J"
+    ],
+    "mapped_landmarks": [
+      "Nagan Chowrangi",
+      "KDA",
+      "Eid Gah Nazimabad",
+      "Liaquatabad",
+      "Gurumandir",
+      "Gul Plaza",
+      "Light House"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  },
+  {
+    "route_id": "qingqi_w86",
+    "route_code": "W86",
+    "mode": "qingqi",
+    "operator_id": "qingqi_independent",
+    "city": "Karachi",
+    "route_name_displayed_on_vehicle": "W86",
+    "start_stop": null,
+    "end_stop": null,
+    "via": [],
+    "mapped_cluster": "4J_overlap",
+    "associated_unstructured_bus_routes": [
+      "4J"
+    ],
+    "mapped_landmarks": [
+      "Nagan Chowrangi",
+      "KDA",
+      "Eid Gah Nazimabad",
+      "Liaquatabad",
+      "Gurumandir",
+      "Gul Plaza",
+      "Light House"
+    ],
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "timings": null,
+    "operational_status": "field_mapped_but_current_operation_unverified",
+    "data_quality": "research_mapped_route_label",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "PIDE/RASTA 2026 paper identifies this Qingqi route label in route-overlap maps. The map provides cluster/landmark context, not a complete ordered route, exact termini, fare, timetable or live operating confirmation. Qingqi routes may change or cease operation."
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "route_id": "intercity_karachi_hyderabad_daewoo",
+    "origin_city": "Karachi",
+    "destination_city": "Hyderabad",
+    "operator_ids": [
+      "daewoo"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_daewoo_sohrab_goth",
+      "karachi_daewoo_taj_complex"
+    ],
+    "destination_terminal_ids": [
+      "hyderabad_daewoo_latifabad"
+    ],
+    "service_status": "route_page_and_terminals_published",
+    "data_quality": "operator_route_listing",
+    "confidence": "high",
+    "sources": [
+      "daewoo_khi_hyd",
+      "daewoo_terminals"
+    ],
+    "notes": "Daewoo route page lists Karachi and Hyderabad terminals/boarding points. Current date-specific fare and departure time are dynamic; query booking engine/operator."
+  },
+  {
+    "route_id": "intercity_karachi_tando_adam",
+    "origin_city": "Karachi",
+    "destination_city": "Tando Adam",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [
+      "Hyderabad"
+    ],
+    "distance_km": 225,
+    "journey_time": "4h 15m daytime; about 5h night (platform estimate)",
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listing_no_operator_times",
+    "data_quality": "booking_platform_listing",
+    "confidence": "medium",
+    "sources": [
+      "merimanzil_tando_adam"
+    ],
+    "notes": "Meri Manzil lists Karachi → Hyderabad → Tando Adam and says no operator departure times are published; fares/seats are available at terminal counter. No specific operator is confirmed."
+  },
+  {
+    "route_id": "intercity_karachi_tando_allahyar",
+    "origin_city": "Karachi",
+    "destination_city": "Tando Allahyar",
+    "operator_ids": [
+      "faisal_movers",
+      "new_khan",
+      "dmc_coaches",
+      "karachi_coach_service",
+      "manthar_transport"
+    ],
+    "via_cities": [
+      "Hyderabad"
+    ],
+    "distance_km": null,
+    "journey_time": "3h 30m–4h (third-party listing)",
+    "fare_min_pkr": 700,
+    "fare_max_pkr": 1500,
+    "departures": null,
+    "origin_terminal_ids": [],
+    "destination_terminal_ids": [],
+    "service_status": "third_party_operator_listing",
+    "data_quality": "third_party_indicative",
+    "confidence": "low",
+    "sources": [
+      "tando_allahyar_listing"
+    ],
+    "notes": "This is Tando ALLAHYAR, not Tando ADAM. Listed operators/fare bands are third-party indicative and must not be reused for Tando Adam."
+  },
+  {
+    "route_id": "intercity_karachi_sukkur",
+    "origin_city": "Karachi",
+    "destination_city": "Sukkur",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_larkana",
+    "origin_city": "Karachi",
+    "destination_city": "Larkana",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_lahore",
+    "origin_city": "Karachi",
+    "destination_city": "Lahore",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_multan",
+    "origin_city": "Karachi",
+    "destination_city": "Multan",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_bahawalpur",
+    "origin_city": "Karachi",
+    "destination_city": "Bahawalpur",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_rawalpindi",
+    "origin_city": "Karachi",
+    "destination_city": "Rawalpindi",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_swat",
+    "origin_city": "Karachi",
+    "destination_city": "Swat",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_peshawar",
+    "origin_city": "Karachi",
+    "destination_city": "Peshawar",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_bajaur",
+    "origin_city": "Karachi",
+    "destination_city": "Bajaur",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_quetta",
+    "origin_city": "Karachi",
+    "destination_city": "Quetta",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_gwadar",
+    "origin_city": "Karachi",
+    "destination_city": "Gwadar",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_ormara",
+    "origin_city": "Karachi",
+    "destination_city": "Ormara",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_skardu",
+    "origin_city": "Karachi",
+    "destination_city": "Skardu",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_gilgit",
+    "origin_city": "Karachi",
+    "destination_city": "Gilgit",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  },
+  {
+    "route_id": "intercity_karachi_muzaffarabad",
+    "origin_city": "Karachi",
+    "destination_city": "Muzaffarabad",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "via_cities": [],
+    "distance_km": null,
+    "journey_time": null,
+    "fare_min_pkr": null,
+    "fare_max_pkr": null,
+    "departures": null,
+    "origin_terminal_ids": [
+      "karachi_bus_terminal_sohrab_goth"
+    ],
+    "destination_terminal_ids": [],
+    "service_status": "destination_listed_booking_directory_operator_unassigned",
+    "data_quality": "booking_platform_directory",
+    "confidence": "low",
+    "sources": [
+      "merimanzil_destinations"
+    ],
+    "notes": "Destination appears in Karachi departure destination directory. This record does not claim a specific operator, daily service, fare, schedule or exact terminal; confirm availability for travel date."
+  }
+]

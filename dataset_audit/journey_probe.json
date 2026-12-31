@@ -1,0 +1,97 @@
+{
+  "method": "Directed breadth-first search on consecutive outbound stop IDs for routes marked operational. Shared IDs allow hypothetical transfers. No walking, reverse trips, timing, or geographic equivalence is inferred.",
+  "origin": "stop_north_nazimabad",
+  "reachable_exact_ids": {
+    "stop_sadar": false,
+    "stop_saddar": false,
+    "stop_sadar_lucky_star": true
+  },
+  "candidate_to_sadar_lucky_star": [
+    {
+      "from_stop": "stop_north_nazimabad",
+      "to_stop": "stop_orange_line_interchange",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_orange_line_interchange",
+      "to_stop": "stop_shahrah_e_humayun",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_shahrah_e_humayun",
+      "to_stop": "stop_hyderi",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_hyderi",
+      "to_stop": "stop_shahrah_e_jehangir",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_shahrah_e_jehangir",
+      "to_stop": "stop_sakhi_hassan",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_sakhi_hassan",
+      "to_stop": "stop_nagan_chowrangi",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_nagan_chowrangi",
+      "to_stop": "stop_up_morr",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_up_morr",
+      "to_stop": "stop_north_karachi",
+      "route_id": "khi_green_line"
+    },
+    {
+      "from_stop": "stop_north_karachi",
+      "to_stop": "stop_five_star_chowrangi",
+      "route_id": "khi_pink_03"
+    },
+    {
+      "from_stop": "stop_five_star_chowrangi",
+      "to_stop": "stop_board_office",
+      "route_id": "khi_pink_03"
+    },
+    {
+      "from_stop": "stop_board_office",
+      "to_stop": "stop_nazimabad_petrol_pump",
+      "route_id": "khi_pink_03"
+    },
+    {
+      "from_stop": "stop_nazimabad_petrol_pump",
+      "to_stop": "stop_essa_nagri",
+      "route_id": "khi_pink_03"
+    },
+    {
+      "from_stop": "stop_essa_nagri",
+      "to_stop": "stop_national_stadium",
+      "route_id": "khi_pink_03"
+    },
+    {
+      "from_stop": "stop_national_stadium",
+      "to_stop": "stop_karsaz",
+      "route_id": "khi_pink_03"
+    },
+    {
+      "from_stop": "stop_karsaz",
+      "to_stop": "stop_nursery",
+      "route_id": "khi_double_decker_01"
+    },
+    {
+      "from_stop": "stop_nursery",
+      "to_stop": "stop_ftc",
+      "route_id": "khi_double_decker_01"
+    },
+    {
+      "from_stop": "stop_ftc",
+      "to_stop": "stop_sadar_lucky_star",
+      "route_id": "khi_pbs_12"
+    }
+  ],
+  "limitation": "Sadar Lucky Star is a separate stop ID from Sadar and Saddar. The path is unverified and is not a travel recommendation."
+}

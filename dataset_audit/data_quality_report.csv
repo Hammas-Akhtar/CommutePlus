@@ -1,0 +1,52 @@
+﻿check_id,scope,severity,tested,affected,finding,examples,recommendation
+id_karachi_routes,karachi routes,error,73,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_local_routes,local routes,error,51,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_stops,stops,error,392,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_operators,operators,error,16,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_fares,fares,error,9,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_Qingqi,Qingqi,error,11,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_connections,connections,error,48,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_intercity_routes,intercity routes,error,18,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_intercity_operators,intercity operators,error,10,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_terminals,terminals,error,4,0,Missing or duplicate primary ID,,Resolve IDs before import.
+id_provincial_routes,provincial routes,error,10,0,Missing or duplicate primary ID,,Resolve IDs before import.
+sequence_route,sequence_route,error,469,0,Unresolved nonempty references,,Reconcile route IDs.
+sequence_stop,sequence_stop,error,469,0,Unresolved nonempty references,,Reconcile stop IDs.
+stop_route,stop_route,error,177,0,Unresolved nonempty references,,Reconcile stop backlinks.
+route_operator,route_operator,error,27,0,Unresolved nonempty references,,Resolve operator IDs.
+route_fare,route_fare,error,53,0,Unresolved nonempty references,,Resolve fare IDs.
+fare_route,fare_route,error,2,0,Unresolved nonempty references,,Resolve fare route IDs.
+qingqi_overlap,qingqi_overlap,error,13,0,Unresolved nonempty references,,Resolve Qingqi IDs.
+intercity_operator,intercity_operator,error,22,0,Unresolved nonempty references,,Resolve operator IDs.
+intercity_terminal,intercity_terminal,error,19,0,Unresolved nonempty references,,Resolve terminal IDs.
+terminal_operator,terminal_operator,error,4,0,Unresolved nonempty references,,Resolve operator IDs.
+source_ids,source_ids,error,323,0,Unresolved nonempty references,,Preserve and resolve source references.
+stop_backlinks,stops,warning,392,191,Stored route_ids differ from sequence-derived memberships,stop_khokharapar_04 | stop_kokharpar_04 | stop_suadabad | stop_model_colony | stop_malir_halt | stop_colony_gate | stop_nata_khan | stop_paf_base_faisal,Rebuild inverse memberships from validated sequence rows in a derived database.
+unlinked_stops,stops,warning,392,65,No route_stops membership,stop_new_sabzi_mandi | stop_hakeem_glass | stop_labour_zone | stop_abdullah_gabol_goth | stop_yousaf_goth | stop_sadar | stop_abdullah_goth | stop_gulshan_hadeed,Identify source and route membership before routing.
+sequence_key,route_stops,error,469,0,Duplicate route/direction/sequence keys,,Resolve duplicate sequence keys.
+sequence_gaps,route/direction groups,warning,31,0,Sequences not contiguous from 1,,Review sequence ordering.
+repeated_stop,route_stops,warning,469,1,Repeated stop within one direction,"('local_a_3', 'outbound', 'local_stop_new_sabzi_mandi')",Check whether repetition is a real loop or transcription error.
+missing_coordinates,stops,critical,392,392,Missing coordinate pair,stop_khokharapar_04 | stop_kokharpar_04 | stop_suadabad | stop_model_colony | stop_malir_halt | stop_colony_gate | stop_nata_khan | stop_paf_base_faisal,Collect and verify coordinates; never invent them.
+invalid_coordinates,stops,error,392,0,Present coordinates outside numeric WGS84 bounds,,Validate coordinates when collected; missing values counted separately.
+fare_bounds,fare references,error,9,0,"Negative, nonnumeric or reversed fare bounds",,Check amount and currency against a dated source.
+intercity_fare_bounds,intercity routes,error,18,0,Invalid numeric fare bounds,,Verify price by date and service.
+date_format,metadata and source access dates,error,27,0,Invalid ISO calendar dates,,Record valid dates and separate service validity dates.
+overlap_bounds,route_connections,error,48,0,Overlap outside 0–100,,Verify research values.
+local_mirror,local_bus_routes vs routes,error,51,0,Local record differs from routes.json copy,,Use one canonical route table.
+fare_semantics,local routes,warning,51,4,Unpublished fare type nevertheless links to a generic estimate,local_legacy_f_22 | local_legacy_w_10 | local_legacy_w_12 | local_legacy_w_9,Keep the estimate as context only; remove the link in a derived model unless its applicability is confirmed.
+metadata_source_ids,metadata,error,26,0,Unresolved metadata source IDs,,Resolve source references.
+exact_duplicates_data_sindh_provincial_routes,data/sindh/provincial_routes.json,warning,10,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_local_bus_routes,data/karachi/local_bus_routes.json,warning,51,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_fares,data/karachi/fares.json,warning,9,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_stops,data/karachi/stops.json,warning,392,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_routes,data/karachi/routes.json,warning,73,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_operators,data/karachi/operators.json,warning,16,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_route_connections,data/karachi/route_connections.json,warning,48,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_route_stops,data/karachi/route_stops.json,warning,469,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_karachi_chingchi_routes,data/karachi/chingchi_routes.json,warning,11,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_intercity_routes,data/intercity/routes.json,warning,18,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_intercity_operators,data/intercity/operators.json,warning,10,0,Exact duplicate rows within file,,Review duplicate rows before import.
+exact_duplicates_data_intercity_terminals,data/intercity/terminals.json,warning,4,0,Exact duplicate rows within file,,Review duplicate rows before import.
+local_stop_count,local routes with listed counts,warning,47,47,"Listed stop count differs from available sequence rows, including routes without sequences",local_a_3 | local_metro_bus | local_a_25 | local_c_1 | local_d_1 | local_d_7 | local_d_11 | local_f_11,Do not interpret directory counts as complete sequences.
+formal_stop_count,formal routes,warning,22,0,Declared stop count differs from sequence rows,,Verify against original stop-level source.
+duplicate_stop_name,stops,warning,392,17,"Repeated case-folded names (groups, not necessarily duplicate places)",karsaz | tower | north karachi | nazimabad petrol pump | gulshan-e-hadeed | kemari | paposh nagar | garden,Disambiguate using coordinates and source IDs before merging.

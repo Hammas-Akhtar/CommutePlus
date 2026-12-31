@@ -1,0 +1,145 @@
+[
+  {
+    "fare_id": "fare_green_line_est",
+    "route_id": "khi_green_line",
+    "fare_type": "distance_based_reported",
+    "min_pkr": 15,
+    "max_pkr": 55,
+    "flat_pkr": null,
+    "conditions": "Supplied research excerpt reports Rs 15–55; not independently checked against a current fare table.",
+    "data_quality": "reported",
+    "confidence": "low",
+    "sources": [
+      "user_supplied_deepseek_excerpt"
+    ],
+    "notes": "Verify with operator before using as current fare."
+  },
+  {
+    "fare_id": "fare_orange_line_est",
+    "route_id": "khi_orange_line",
+    "fare_type": "flat_reported",
+    "min_pkr": 20,
+    "max_pkr": 20,
+    "flat_pkr": 20,
+    "conditions": "Supplied research excerpt reports Rs 20 flat; current official fare card not located.",
+    "data_quality": "reported",
+    "confidence": "low",
+    "sources": [
+      "user_supplied_deepseek_excerpt"
+    ],
+    "notes": "Verify current fare."
+  },
+  {
+    "fare_id": "fare_peoples_bus_est",
+    "route_id": null,
+    "mode": "bus",
+    "fare_type": "reported_distance_band",
+    "min_pkr": 80,
+    "max_pkr": 120,
+    "flat_pkr": null,
+    "conditions": "Community directory reports Rs 80–120; older research excerpt reports Rs 80 up to 15 km and Rs 120 above 15 km.",
+    "data_quality": "reported_estimate",
+    "confidence": "low",
+    "sources": [
+      "rasta_local"
+    ],
+    "notes": "Not a current official fare schedule; do not attach to every route as exact fare."
+  },
+  {
+    "fare_id": "fare_pink_bus_est",
+    "route_id": null,
+    "mode": "pink_bus",
+    "fare_type": "reported_flat",
+    "min_pkr": 50,
+    "max_pkr": 50,
+    "flat_pkr": 50,
+    "conditions": "Supplied research excerpt reports Rs 50 per ride; current official fare card not found.",
+    "data_quality": "reported_estimate",
+    "confidence": "low",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Verify with SMTA."
+  },
+  {
+    "fare_id": "fare_ev_bus_est",
+    "route_id": null,
+    "mode": "ev_bus",
+    "fare_type": "reported_range",
+    "min_pkr": 80,
+    "max_pkr": 120,
+    "flat_pkr": null,
+    "conditions": "Community directory reports EV/Double Decker estimate Rs 80; supplied research excerpt has different reported distance bands.",
+    "data_quality": "reported_estimate",
+    "confidence": "low",
+    "sources": [
+      "rasta_local"
+    ],
+    "notes": "Fare range is not route-specific and requires confirmation."
+  },
+  {
+    "fare_id": "fare_local_bus_est",
+    "route_id": null,
+    "mode": "minibus",
+    "fare_type": "estimated_range",
+    "min_pkr": 30,
+    "max_pkr": 150,
+    "flat_pkr": null,
+    "conditions": "RastaYaar current directory estimate for mini bus/coach.",
+    "data_quality": "community_estimate",
+    "confidence": "low",
+    "sources": [
+      "rasta_local"
+    ],
+    "notes": "Not official, not route-specific and can vary with distance/operator."
+  },
+  {
+    "fare_id": "fare_unstructured_fieldwork_general",
+    "route_id": null,
+    "mode": "minibus",
+    "fare_type": "historical_general_rate",
+    "min_pkr": null,
+    "max_pkr": null,
+    "flat_pkr": null,
+    "conditions": "PIDE/RASTA fieldwork reported general rate at time of fieldwork as PKR 20 per 10 km; operators may deviate.",
+    "data_quality": "research_fieldwork_2026",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Not a current fare quote and not a route-specific rate."
+  },
+  {
+    "fare_id": "fare_chingchi_unknown",
+    "route_id": null,
+    "mode": "qingqi",
+    "fare_type": "unknown",
+    "min_pkr": null,
+    "max_pkr": null,
+    "flat_pkr": null,
+    "conditions": "No reliable route-specific current fare found.",
+    "data_quality": "not_available",
+    "confidence": "low",
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Do not infer or estimate a Chingchi fare."
+  },
+  {
+    "fare_id": "fare_intercity_unknown",
+    "route_id": null,
+    "mode": "intercity_coach",
+    "fare_type": "dynamic_not_published_in_dataset",
+    "min_pkr": null,
+    "max_pkr": null,
+    "flat_pkr": null,
+    "conditions": "Dynamic by date, class, operator and availability.",
+    "data_quality": "not_available",
+    "confidence": "low",
+    "sources": [
+      "daewoo_khi_hyd",
+      "merimanzil_tando_adam"
+    ],
+    "notes": "Check operator or booking platform for date-specific fare."
+  }
+]

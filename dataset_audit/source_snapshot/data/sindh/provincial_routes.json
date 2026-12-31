@@ -1,0 +1,225 @@
+[
+  {
+    "route_id": "sindh_hyd_01",
+    "route_code": "HYD-01",
+    "city": "Hyderabad",
+    "origin": "Hyder Chowk",
+    "destination": "Hatri Police Station",
+    "via": [
+      "Fatima Jinnah NBP",
+      "Civic Center",
+      "Giddu Chowk",
+      "Qasim Chowk",
+      "Central Jail Hyderabad",
+      "ISRA Hospital"
+    ],
+    "distance_km": 15,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "SMTA provincial bus route; local Hyderabad route, not Karachi intercity."
+  },
+  {
+    "route_id": "sindh_hyd_02",
+    "route_code": "HYD-02",
+    "city": "Hyderabad",
+    "origin": "Hala Naka Hyderabad",
+    "destination": "Tando Allahyar",
+    "via": [
+      "New Sabzi Mandi",
+      "Mirrani Goth",
+      "Tando Jam Toll",
+      "Detta Goth",
+      "Goth Misri Solangi",
+      "Tando Jam",
+      "Khesana Mori",
+      "Rashidabad"
+    ],
+    "distance_km": 40,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Tando ALLAHYAR, not Tando ADAM. Kept separate."
+  },
+  {
+    "route_id": "sindh_hyd_03",
+    "route_code": "HYD-03",
+    "city": "Hyderabad",
+    "origin": "Hyder Chowk",
+    "destination": "Kohsar Colony",
+    "via": [
+      "Tandi Sarak",
+      "Autobahn Road",
+      "Latifabad",
+      "Airport Road"
+    ],
+    "distance_km": 14,
+    "status": "inactive",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "SMTA directory marks inactive."
+  },
+  {
+    "route_id": "sindh_lrk_01",
+    "route_code": "LRK-01",
+    "city": "Larkana",
+    "origin": "New Bus Stand",
+    "destination": "Dokri",
+    "via": [
+      "Indus Highway",
+      "Naka Number 07",
+      "Sachal Chowk",
+      "Chandka",
+      "Mohtarma Benazir Bhutto Medical University",
+      "Allahabad",
+      "Qaid-e-Awam"
+    ],
+    "distance_km": 32,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Provincial route; not a Karachi-origin intercity route."
+  },
+  {
+    "route_id": "sindh_suk_01",
+    "route_code": "SUK-01",
+    "city": "Sukkur",
+    "origin": "Rohri Railway Station",
+    "destination": "Dua Chowk",
+    "via": [
+      "Globe Chowk",
+      "Lab-e-Mehran",
+      "Beari Chowk",
+      "City Point",
+      "IBA University",
+      "Pakola Chowk",
+      "IBA Public School Sukkur",
+      "7/11 Store",
+      "Launch More"
+    ],
+    "distance_km": 29,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Provincial route; not a Karachi-origin intercity route."
+  },
+  {
+    "route_id": "sindh_mirpur_khas",
+    "route_code": "Mirpur Khas",
+    "city": "Mirpur Khas",
+    "origin": "New Civil Hospital",
+    "destination": "Mirwah",
+    "via": [
+      "Terminal Bus Adda",
+      "Old Civil City",
+      "Jarwari Shakh",
+      "Laghari Pump",
+      "Saman Goth",
+      "Bilaro Shah"
+    ],
+    "distance_km": 32,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Provincial route; not a Karachi-origin intercity route."
+  },
+  {
+    "route_id": "sindh_sba",
+    "route_code": "SBA",
+    "city": "Shaheed Benazirabad",
+    "origin": "3 Water Naka",
+    "destination": "Sakrand",
+    "via": [
+      "QUEST University",
+      "New Naka",
+      "Sheraz Chowk",
+      "Farsi Bagh",
+      "Sanghar Road",
+      "NADRA Office"
+    ],
+    "distance_km": 27,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Provincial route; not a Karachi-origin intercity route."
+  },
+  {
+    "route_id": "sindh_shikarpur",
+    "route_code": "Shikarpur",
+    "city": "Shikarpur",
+    "origin": "Sindhri Hotel Sukkur",
+    "destination": "Shikarpur",
+    "via": [
+      "Dreha",
+      "Qasim Goth",
+      "Dalgot",
+      "Lakhi",
+      "Goth Jano Sharif",
+      "Jaffer Shah Graveyard",
+      "DC Office",
+      "20 Bed Hospital",
+      "Shaikh Ayaz University",
+      "Shikarpur Bus Stand",
+      "Civil Hospital",
+      "Govt. High School #01",
+      "Jahaz Chowk"
+    ],
+    "distance_km": 32,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Provincial route; not a Karachi-origin intercity route."
+  },
+  {
+    "route_id": "sindh_khairpur_01",
+    "route_code": "Khairpur 01",
+    "city": "Khairpur",
+    "origin": "Khairpur Bus Terminal",
+    "destination": "Ranipur",
+    "via": [
+      "Bhurgari",
+      "Jani Buriro",
+      "Mitri",
+      "Deh Sohu",
+      "Kot Diji",
+      "Jiskani",
+      "Arab Solangi",
+      "Kumb",
+      "Jando Maskakh"
+    ],
+    "distance_km": 45,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Provincial route; not a Karachi-origin intercity route."
+  },
+  {
+    "route_id": "sindh_khairpur_02",
+    "route_code": "Khairpur 02",
+    "city": "Khairpur",
+    "origin": "Khairpur Bus Terminal",
+    "destination": "Rohri",
+    "via": [
+      "Bhurgari",
+      "Therhi",
+      "Babarloi",
+      "Daewoo Bus Terminal",
+      "Rohri Sukkur Bus Terminal"
+    ],
+    "distance_km": 22,
+    "status": "operational",
+    "sources": [
+      "smta_route_map"
+    ],
+    "notes": "Provincial route; not a Karachi-origin intercity route."
+  }
+]

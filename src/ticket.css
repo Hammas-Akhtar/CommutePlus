@@ -1,0 +1,21 @@
+.ticket-download { display: flex; flex-direction: column; align-items: flex-start; }
+.ticket-spinner { animation: ticket-spin .8s linear infinite; }
+@keyframes ticket-spin { to { transform: rotate(360deg); } }
+.ticket-preview-page { max-width: 760px; margin: 0 auto; }
+.ticket-document {
+  width: 100%;
+  background: #eef4f6;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px #183b5012;
+}
+.ticket-sheet { display: block; width: 100%; height: auto; }
+@media print {
+  @page { size: A4 portrait; margin: 0; }
+  .ticket-preview-page .page-heading, .ticket-preview-page .ticket-actions { display: none !important; }
+  .ticket-preview-page { max-width: none; margin: 0; }
+  .main-content { min-height: 0; }
+  .ticket-document { width: 210mm; max-width: 100%; border: 0; border-radius: 0; box-shadow: none; }
+  .ticket-sheet { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

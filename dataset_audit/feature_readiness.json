@@ -1,0 +1,110 @@
+{
+  "assessment_scope": "Contents of the supplied ZIP only. Status describes data readiness, with external dependencies called out. It does not certify current operations.",
+  "allowed_statuses": [
+    "Available",
+    "Partially Available",
+    "Missing",
+    "Requires External Integration",
+    "Requires Verification"
+  ],
+  "capabilities": [
+    {
+      "capability": "Route discovery",
+      "required_data": "Route identifiers, names, endpoints, status and provenance",
+      "available_data": "73 Karachi route records plus 11 separate Qingqi labels. The 51 local directory records are unverified or legacy.",
+      "status": "Partially Available",
+      "conditions": "Show source and status. Do not present all listings as operating services."
+    },
+    {
+      "capability": "Stop discovery",
+      "required_data": "Named stops, stable IDs, coordinates and route membership",
+      "available_data": "392 named stops, no coordinates; 469 outbound sequence rows for 31 routes. Inverse memberships are incomplete.",
+      "status": "Partially Available",
+      "conditions": "Offer text search with ambiguity warnings after reconciling memberships."
+    },
+    {
+      "capability": "Complete journey planning",
+      "required_data": "Verified directional stop patterns, trips, service dates, times and walking links",
+      "available_data": "Some candidate outbound sequences exist. No trip timetable, service calendar or walking links.",
+      "status": "Missing",
+      "conditions": "A sequence-only graph can be demonstrated with explicit limitations."
+    },
+    {
+      "capability": "Walking directions",
+      "required_data": "Pedestrian network, coordinates and walking-route calculation",
+      "available_data": "No pedestrian network or coordinates.",
+      "status": "Requires External Integration",
+      "conditions": "Acquire a suitable pedestrian network and routing engine or licensed walking service."
+    },
+    {
+      "capability": "Transfer planning",
+      "required_data": "Boarding locations, connected stop/platform IDs, walking time and service compatibility",
+      "available_data": "48 research overlap records, none of which defines a usable transfer edge or minimum transfer time.",
+      "status": "Missing",
+      "conditions": "Shared stop IDs can suggest candidates for field verification only."
+    },
+    {
+      "capability": "Fare estimation",
+      "required_data": "Current operator-approved fare rules, effective dates and route or zone applicability",
+      "available_data": "Nine low-confidence fare references; two route-specific references are unverified. Other values are generic, historical or absent.",
+      "status": "Requires Verification",
+      "conditions": "No verified current route fare is available. Label any displayed historical estimate and its source."
+    },
+    {
+      "capability": "Schedule information",
+      "required_data": "Trips, stop times, operating dates and exceptions",
+      "available_data": "No structured local trip schedules or service calendars.",
+      "status": "Missing",
+      "conditions": "Do not display invented departure or arrival times."
+    },
+    {
+      "capability": "Map visualization",
+      "required_data": "Geocoded stops or route geometry and a map renderer",
+      "available_data": "No stop coordinates, route shapes or map geometry.",
+      "status": "Missing",
+      "conditions": "Acquire coordinates and geometry, then integrate a map renderer."
+    },
+    {
+      "capability": "Live location",
+      "required_data": "Device location permission and mobile location integration",
+      "available_data": "No device location integration is supplied by a static dataset.",
+      "status": "Requires External Integration",
+      "conditions": "Implement platform location access with user permission and a manual origin fallback."
+    },
+    {
+      "capability": "Live bus tracking",
+      "required_data": "Timestamped vehicle positions linked to services",
+      "available_data": "No real-time vehicle positions or live feed.",
+      "status": "Requires External Integration",
+      "conditions": "Obtain an authorized operator feed and check freshness and trip matching."
+    },
+    {
+      "capability": "Intercity discovery",
+      "required_data": "Cities, operator directory, route evidence and terminals",
+      "available_data": "18 destination records, 10 operator-directory entries and 4 terminals. Only one operator route page is represented.",
+      "status": "Partially Available",
+      "conditions": "Distinguish operator-published, third-party and destination-only listings."
+    },
+    {
+      "capability": "Intercity schedules",
+      "required_data": "Operator-specific dated services, departures, arrivals and availability",
+      "available_data": "No departure times, arrival times, calendars or date-specific inventory.",
+      "status": "Missing",
+      "conditions": "Obtain operator-confirmed schedules or an authorized inventory integration."
+    },
+    {
+      "capability": "Ticket booking",
+      "required_data": "Authorized operator inventory, reservations and booking integration",
+      "available_data": "No booking integration or inventory in the pack. Some directory records contain website links.",
+      "status": "Requires External Integration",
+      "conditions": "Keep the in-app booking feature marked Coming Soon."
+    },
+    {
+      "capability": "Operator directory",
+      "required_data": "Operator or authority names and source labels",
+      "available_data": "Karachi and intercity directories contain names, some contact details and notes; some entries are placeholders or authorities.",
+      "status": "Available",
+      "conditions": "Available for directory display only. A listed operator does not prove service on a route."
+    }
+  ]
+}

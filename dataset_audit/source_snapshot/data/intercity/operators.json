@@ -1,0 +1,98 @@
+[
+  {
+    "operator_id": "daewoo",
+    "name": "Daewoo Express",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Pakistan",
+    "website": "https://daewoo.com.pk",
+    "phone": "042-111-007-008",
+    "notes": "Official terminal directory lists Karachi and Hyderabad terminals."
+  },
+  {
+    "operator_id": "faisal_movers",
+    "name": "Faisal Movers",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Pakistan",
+    "website": "https://faisalmovers.com",
+    "notes": "Listed as an intercity operator in government travel directory; Tando Allahyar listing is third-party, not a direct Tando Adam confirmation."
+  },
+  {
+    "operator_id": "new_khan",
+    "name": "New Khan",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Pakistan",
+    "notes": "Listed in a third-party Karachi-Tando Allahyar listing; not verified for Tando Adam."
+  },
+  {
+    "operator_id": "dmc_coaches",
+    "name": "DMC Coaches",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Sindh",
+    "notes": "Listed in a third-party Karachi-Tando Allahyar listing; not verified for Tando Adam."
+  },
+  {
+    "operator_id": "karachi_coach_service",
+    "name": "Karachi Coach Service",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Sindh",
+    "notes": "Listed in a third-party Karachi-Tando Allahyar listing; not verified for Tando Adam."
+  },
+  {
+    "operator_id": "manthar_transport",
+    "name": "Manthar Transport",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Sindh",
+    "notes": "Listed in a third-party Karachi-Tando Allahyar listing; not verified for Tando Adam."
+  },
+  {
+    "operator_id": "niazi_express",
+    "name": "Niazi Express",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Pakistan",
+    "website": "http://www.niaziexpress.com/",
+    "notes": "Listed as a Pakistani intercity bus company by the Ministry of Foreign Affairs; route-level Karachi destination coverage not verified in this pack."
+  },
+  {
+    "operator_id": "skyways",
+    "name": "Skyways",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Pakistan",
+    "website": "http://www.skywaysbus.com/",
+    "notes": "Listed as a Pakistani intercity bus company by the Ministry of Foreign Affairs; route-level Karachi destination coverage not verified in this pack."
+  },
+  {
+    "operator_id": "bilal_travels",
+    "name": "Bilal Travels",
+    "modes": [
+      "intercity_coach"
+    ],
+    "service_area": "Pakistan",
+    "notes": "Listed as a Pakistani intercity bus company by the Ministry of Foreign Affairs; route-level Karachi destination coverage not verified in this pack."
+  },
+  {
+    "operator_id": "unassigned_terminal_services",
+    "name": "Terminal-listed intercity services (operator not published)",
+    "modes": [
+      "intercity_coach",
+      "intercity_van"
+    ],
+    "service_area": "Pakistan",
+    "notes": "Destination listing exists but route-level operator identity is not available."
+  }
+]

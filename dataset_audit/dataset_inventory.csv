@@ -1,0 +1,21 @@
+﻿path,type,records,unit,important_fields,coverage,completeness,potential_use
+data/,directory (inferred),,,,,Implicit archive directory,
+data/intercity/,directory (inferred),,,,,Implicit archive directory,
+data/karachi/,directory (inferred),,,,,Implicit archive directory,
+data/metadata/,directory (inferred),,,,,Implicit archive directory,
+data/sindh/,directory (inferred),,,,,Implicit archive directory,
+README.md,md,1,1 document,Package description and status definitions,Pack-wide,Narrative only; no license grant found,Read provenance and limitations
+data/metadata/metadata.json,json,1,1 object,"version, generated_at, counts, critical_gaps",Pack-wide,Summary populated; not independent validation,Version and scope display
+data/metadata/sources.json,json,26,source entries,"name, url, source_type, accessed_on, notes",Pakistan / Karachi / Sindh,26 entries; some have no URL; no explicit license field,Provenance register
+data/sindh/provincial_routes.json,json,10,route records,"route_id, city, origin, destination, via, distance_km, status, sources",Seven Sindh city areas,"Names and via lists; no coordinates, trips or schedules","Provincial route directory, separate from Karachi intercity"
+data/karachi/local_bus_routes.json,json,51,route records,"route_id, short_name, start_stop, end_stop, status, timings, sources",Karachi,"51 records also in routes.json; 47 listed, 4 legacy; no usable times",Unverified local directory
+data/karachi/fares.json,json,9,fare references,"fare_id, route_id, fare_type, min_pkr, max_pkr, confidence, sources",Karachi / intercity reference,All low confidence; only two route-specific references,Labelled estimates or historical context only
+data/karachi/stops.json,json,392,stop records,"stop_id, name, lat, lng, geocode_status, route_ids",Karachi,392 names; no coordinates; 65 not referenced by route_stops,Searchable names after reconciliation
+data/karachi/routes.json,json,73,route records,"route_id, short_name, mode, start_stop, end_stop, via, status, sources",Karachi,22 formal and 51 local records; no geometry or trip schedules,Route directory with status labels
+data/karachi/operators.json,json,16,operator entries,"operator_id, name, modes, service_area, website, notes",Karachi / Pakistan,16 entries include authorities and placeholders,Operator and authority lookup
+data/karachi/route_connections.json,json,48,overlap records,"connection_id, mode, route_a, route_b, qingqi_route_ids, overlap_percent",Karachi,45 bus overlaps and 3 Qingqi overlaps; no boarding transfer edges,Research context only
+data/karachi/route_stops.json,json,469,sequence rows,"route_id, stop_id, sequence, direction",Karachi,469 outbound rows for 31 routes; backlinks incomplete,"Ordered candidate stops, subject to validation"
+data/karachi/chingchi_routes.json,json,11,route label records,"route_id, route_code, mapped_landmarks, operational_status, sources",Karachi,11 labels; no ordered stops or confirmed current operations,Research label and overlap discovery
+data/intercity/routes.json,json,18,destination / route records,"route_id, origin_city, destination_city, operator_ids, terminal IDs, departures, sources",Karachi to 18 listed destinations,"One operator route page, two other specific listings, 15 directory entries; no departures",Destination discovery with evidence labels
+data/intercity/operators.json,json,10,operator entries,"operator_id, name, modes, website, phone, notes",Pakistan / Sindh,10 entries including unassigned placeholder; not a service list,Operator directory
+data/intercity/terminals.json,json,4,terminal entries,"terminal_id, name, city, address, phone, operator_ids, sources",Karachi and Hyderabad,"4 entries; no coordinates; 3 Karachi, 1 Hyderabad",Terminal contact directory

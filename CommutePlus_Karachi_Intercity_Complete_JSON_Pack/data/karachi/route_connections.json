@@ -1,0 +1,576 @@
+[
+  {
+    "connection_id": "qingqi_gulistan_overlap",
+    "mode": "qingqi",
+    "qingqi_route_ids": [
+      "qingqi_z1",
+      "qingqi_ma"
+    ],
+    "related_bus_route": "Gulistan Coach",
+    "mapped_landmarks": [
+      "Civil Hospital",
+      "Mazar-e-Quaid",
+      "Hassan Square",
+      "NIPA",
+      "Millennium Mall",
+      "Pehlawan Goth",
+      "Safoora",
+      "Abdullah Shah Ghazi Mazar",
+      "Sultan Masjid",
+      "Korangi Crossing"
+    ],
+    "overlap_percent": 8.8,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Paper reports Z1 and MA overlap with Gulistan Coach; landmarks are map labels, not an ordered stop sequence."
+  },
+  {
+    "connection_id": "qingqi_4l_overlap",
+    "mode": "qingqi",
+    "qingqi_route_ids": [
+      "qingqi_gs",
+      "qingqi_s7",
+      "qingqi_2d",
+      "qingqi_8",
+      "qingqi_f12",
+      "qingqi_v1"
+    ],
+    "related_bus_route": "4L",
+    "mapped_landmarks": [
+      "Tower",
+      "Gurumandir",
+      "Teen Hatti",
+      "Karimabad",
+      "Sohrab Goth",
+      "Sachal Mor",
+      "New Sabzi Mandi"
+    ],
+    "overlap_percent": 37,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Paper reports these Qingqi route labels overlaid with Bus 4L; route order is a bus corridor/map context, not each Qingqi route sequence."
+  },
+  {
+    "connection_id": "qingqi_4j_overlap",
+    "mode": "qingqi",
+    "qingqi_route_ids": [
+      "qingqi_gs",
+      "qingqi_t11",
+      "qingqi_v1",
+      "qingqi_w1",
+      "qingqi_w86"
+    ],
+    "related_bus_route": "4J",
+    "mapped_landmarks": [
+      "Nagan Chowrangi",
+      "KDA",
+      "Eid Gah Nazimabad",
+      "Liaquatabad",
+      "Gurumandir",
+      "Gul Plaza",
+      "Light House"
+    ],
+    "overlap_percent": 79,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Paper reports these Qingqi route labels overlaid with Bus 4J; route order is map context, not each Qingqi route sequence."
+  },
+  {
+    "connection_id": "overlap_khan_coach_4j",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Khan Coach",
+    "route_b": "4J",
+    "overlap_percent": 43,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_bus_4l_4q",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Bus 4L",
+    "route_b": "4Q",
+    "overlap_percent": 52,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_w_11_4q",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "W-11",
+    "route_b": "4Q",
+    "overlap_percent": 45,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_z2_bus_20",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Z2",
+    "route_b": "Bus 20",
+    "overlap_percent": 57,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_4q_4l",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "4Q",
+    "route_b": "4L",
+    "overlap_percent": 67,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_bus_55_bus_51",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Bus 55",
+    "route_b": "Bus 51",
+    "overlap_percent": 69,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_bus_51_bus_55",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Bus 51",
+    "route_b": "Bus 55",
+    "overlap_percent": 66,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_ilyas_coach_abdullah_coach",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Ilyas Coach",
+    "route_b": "Abdullah coach",
+    "overlap_percent": 59,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_bus_7c_g_19",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Bus 7C",
+    "route_b": "G-19",
+    "overlap_percent": 21,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_g_11_g_27",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "G-11",
+    "route_b": "G-27",
+    "overlap_percent": 38,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_g7_full_route_g_3",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "G7 full route",
+    "route_b": "G-3",
+    "overlap_percent": 54,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_sheraz_coach_g_3",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Sheraz Coach",
+    "route_b": "G-3",
+    "overlap_percent": 46,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_a3_g_7",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "A3",
+    "route_b": "G-7",
+    "overlap_percent": 29,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_g3_g_7",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "G3",
+    "route_b": "G-7",
+    "overlap_percent": 63,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_mehsood_coach_m_shuttle",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Mehsood Coach",
+    "route_b": "M-Shuttle",
+    "overlap_percent": 36,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_x8_n4",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "X8",
+    "route_b": "N4",
+    "overlap_percent": 36,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_awaan_coach_mashallah",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Awaan coach",
+    "route_b": "MashAllah",
+    "overlap_percent": 47,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_new_afridi_coach_n5",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "New Afridi Coach",
+    "route_b": "N5",
+    "overlap_percent": 62,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_c_1_mashriq",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "C-1",
+    "route_b": "Mashriq",
+    "overlap_percent": 83,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_11_c_sl_1",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "11-C",
+    "route_b": "SL-1",
+    "overlap_percent": 66,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_m_shuttle_mehsood",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "M Shuttle",
+    "route_b": "Mehsood",
+    "overlap_percent": 45,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_h_sl_1",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "H",
+    "route_b": "SL-1",
+    "overlap_percent": 45,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_al_rizwan_muslim",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Al Rizwan",
+    "route_b": "Muslim",
+    "overlap_percent": 70,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_d7_w_18",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "D7",
+    "route_b": "W-18",
+    "overlap_percent": 61,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_d1_muslim",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "D1",
+    "route_b": "Muslim",
+    "overlap_percent": 56,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_f_11_w_22",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "F-11",
+    "route_b": "W-22",
+    "overlap_percent": 30,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_n4_new_afridi",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "N4",
+    "route_b": "New Afridi",
+    "overlap_percent": 44,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_bilal_coach_x_23",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Bilal coach",
+    "route_b": "X-23",
+    "overlap_percent": 50,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_n5_new_afridi",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "N5",
+    "route_b": "New Afridi",
+    "overlap_percent": 48,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_g_17_a_25",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "G-17",
+    "route_b": "A-25",
+    "overlap_percent": 33,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_al_qadri_sheraz",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Al-Qadri",
+    "route_b": "Sheraz",
+    "overlap_percent": 86,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_rind_coach_x_8",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Rind Coach",
+    "route_b": "X-8",
+    "overlap_percent": 34,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_gulistan_coach_sheraz",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Gulistan coach",
+    "route_b": "Sheraz",
+    "overlap_percent": 31,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_bus_20_z2",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Bus 20",
+    "route_b": "Z2",
+    "overlap_percent": 33,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_16_al_rizwan",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "16",
+    "route_b": "Al Rizwan",
+    "overlap_percent": 69,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_marwat_coach_d_11",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Marwat Coach",
+    "route_b": "D-11",
+    "overlap_percent": 45,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_muslim_coach_al_rizwan",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Muslim Coach",
+    "route_b": "Al Rizwan",
+    "overlap_percent": 90,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_mashallah_coach_awaan",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "MashAllah Coach",
+    "route_b": "Awaan",
+    "overlap_percent": 59,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_w_25_awaan",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "W-25",
+    "route_b": "Awaan",
+    "overlap_percent": 32,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_mashriq_coach_bilal",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Mashriq coach",
+    "route_b": "Bilal",
+    "overlap_percent": 44,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_x23_bilal",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "X23",
+    "route_b": "Bilal",
+    "overlap_percent": 65,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_g_19_gulistan",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "G-19",
+    "route_b": "Gulistan",
+    "overlap_percent": 28,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_abdullah_coach_ilyas",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Abdullah coach",
+    "route_b": "Ilyas",
+    "overlap_percent": 72,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_z_18_ilyas",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "Z-18",
+    "route_b": "Ilyas",
+    "overlap_percent": 81,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  },
+  {
+    "connection_id": "overlap_4j_khan",
+    "mode": "unstructured_bus_overlap",
+    "route_a": "4J",
+    "route_b": "Khan",
+    "overlap_percent": 66,
+    "sources": [
+      "pide_unstructured"
+    ],
+    "notes": "Research-paper overlap statistic; not a route direction, service status or stop sequence."
+  }
+]

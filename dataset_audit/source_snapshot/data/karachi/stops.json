@@ -1,0 +1,4562 @@
+[
+  {
+    "stop_id": "stop_khokharapar_04",
+    "name": "Khokharapar 04",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kokharpar_04",
+    "name": "Kokharpar 04",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_suadabad",
+    "name": "Suadabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_model_colony",
+    "name": "Model Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_malir_halt",
+    "name": "Malir Halt",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_colony_gate",
+    "name": "Colony Gate",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_nata_khan",
+    "name": "Nata Khan",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_paf_base_faisal",
+    "name": "PAF Base Faisal",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_karsaz",
+    "name": "Karsaz",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_nursery",
+    "name": "Nursery",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ftc",
+    "name": "FTC",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_regent_plaza",
+    "name": "Regent Plaza",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_metropole_hotel",
+    "name": "Metropole Hotel",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_press_club",
+    "name": "Press Club",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_i_i_chundrigar_road",
+    "name": "I.I. Chundrigar Road",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_tower",
+    "name": "Tower",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ici_flyover",
+    "name": "ICI Flyover",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_dockyard",
+    "name": "Dockyard",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_north_karachi",
+    "name": "North Karachi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_shafiq_mor",
+    "name": "Shafiq Mor",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_sorab_goth",
+    "name": "Sorab Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gulshan",
+    "name": "Gulshan",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_nipa",
+    "name": "NIPA",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_johar",
+    "name": "Johar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_cod",
+    "name": "COD",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_shah_faisal_colony",
+    "name": "Shah Faisal Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_singer_chowrangi",
+    "name": "Singer Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_korangi_05",
+    "name": "Korangi #05",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_nasir_jump",
+    "name": "Nasir Jump",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_indus_hospital",
+    "name": "Indus Hospital",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_korangi_crossing",
+    "name": "Korangi Crossing",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_five_star_chowrangi",
+    "name": "Five Star Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_board_office",
+    "name": "Board Office",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_nazimabad_petrol_pump",
+    "name": "Nazimabad Petrol Pump",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_essa_nagri",
+    "name": "Essa Nagri",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_national_stadium",
+    "name": "National Stadium",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kala_pull",
+    "name": "Kala Pull",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_akhtar_colony",
+    "name": "Akhtar Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_shan_chowrangi",
+    "name": "Shan Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gulshan_e_hadeed",
+    "name": "Gulshan-e-Hadeed",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_port_qasim_chowrangi",
+    "name": "Port Qasim Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_bahan_colony",
+    "name": "Bahan Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_manzil_pump",
+    "name": "Manzil Pump",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_qaidabad",
+    "name": "Qaidabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_malir_15",
+    "name": "Malir 15",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_numaish",
+    "name": "Numaish",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_zaibunisa_street",
+    "name": "Zaibunisa Street",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_zainab_market",
+    "name": "Zainab Market",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_metropole",
+    "name": "Metropole",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_frere_hall",
+    "name": "Frere Hall",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_teen_talwar",
+    "name": "Teen Talwar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_do_talwar",
+    "name": "Do Talwar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_pak_tower",
+    "name": "Pak Tower",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_abdullah_shah_ghazi",
+    "name": "Abdullah Shah Ghazi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_dolmen_mall",
+    "name": "Dolmen Mall",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_clock_tower",
+    "name": "Clock Tower",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_khayaban_e_ittehad",
+    "name": "Khayaban-e-Ittehad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ibrahim_hyderi",
+    "name": "Ibrahim Hyderi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ayesha_manzil",
+    "name": "Ayesha Manzil",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_lalukhait",
+    "name": "Lalukhait",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_teen_hatti",
+    "name": "Teen Hatti",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_jahangir_road",
+    "name": "Jahangir Road",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_guru_mandar",
+    "name": "Guru Mandar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_taj_complex",
+    "name": "Taj Complex",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_sindh_high_court",
+    "name": "Sindh High Court",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_jackson_market",
+    "name": "Jackson Market",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kemari",
+    "name": "Kemari",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_surjani",
+    "name": "Surjani",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ziauddin_chowrangi",
+    "name": "Ziauddin Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kda_chowrangi",
+    "name": "KDA Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_mosa_colony",
+    "name": "Mosa Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_mangopir",
+    "name": "Mangopir",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_site_area",
+    "name": "Site Area",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gulbai",
+    "name": "Gulbai",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gulshan_e_bihar_orangi_town",
+    "name": "Gulshan-e-Bihar Orangi Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_banaras",
+    "name": "Banaras",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_paposh_nagar",
+    "name": "Paposh Nagar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_golimar",
+    "name": "Golimar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_garden",
+    "name": "Garden",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_pib",
+    "name": "PIB",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_jail_road",
+    "name": "Jail Road",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_bahadurabad",
+    "name": "Bahadurabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_baloch_colony",
+    "name": "Baloch Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_mehmoodabad",
+    "name": "Mehmoodabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_manzoor_colony",
+    "name": "Manzoor Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_dha_phase_1",
+    "name": "DHA Phase 1",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_bilal_chowrangi",
+    "name": "Bilal Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_mosamiyat",
+    "name": "Mosamiyat",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_suparco",
+    "name": "Suparco",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gulzar_e_hijri",
+    "name": "Gulzar-e-Hijri",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_abdul_hasphani",
+    "name": "Abdul Hasphani",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gulshan_e_iqbal",
+    "name": "Gulshan-e-Iqbal",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_muqa_chowk",
+    "name": "Muqa Chowk",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_shepowner",
+    "name": "Shepowner",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kati_pahari",
+    "name": "Kati Pahari",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_orangi",
+    "name": "Orangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gulshan_e_ghazi_g7_stop",
+    "name": "Gulshan-e-Ghazi G7 Stop",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_yousuf_goth",
+    "name": "Yousuf Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_saeedabad",
+    "name": "Saeedabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_baldia",
+    "name": "Baldia",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ittehad_town",
+    "name": "Ittehad Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_naval_colony",
+    "name": "Naval Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_moach_goth",
+    "name": "Moach Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_sher_shah",
+    "name": "Sher Shah",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_agra_taj",
+    "name": "Agra Taj",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_dua_restaurant",
+    "name": "Dua Restaurant",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ici",
+    "name": "ICI",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_mera_naka",
+    "name": "Mera Naka",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_agra_taj_colony",
+    "name": "Agra Taj Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kpt",
+    "name": "KPT",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_bahria_complex",
+    "name": "Bahria Complex",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_pidc",
+    "name": "PIDC",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_punjabi_chowrangi",
+    "name": "Punjabi Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gizri",
+    "name": "Gizri",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_khayaban_e_shamsheer",
+    "name": "Khayaban-e-Shamsheer",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_abdullah_shah_ghazi_mazar",
+    "name": "Abdullah Shah Ghazi Mazar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_bilawal_chowrangi",
+    "name": "Bilawal Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ziauddin_hospital",
+    "name": "Ziauddin Hospital",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_memon_goth",
+    "name": "Memon Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_khokharapar_rcd_ground",
+    "name": "Khokharapar RCD Ground",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kala_board",
+    "name": "Kala Board",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_dawood_chowrangi",
+    "name": "Dawood Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_89_chowrangi",
+    "name": "89 Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_landhi",
+    "name": "Landhi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_korangi",
+    "name": "Korangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_qayyumabad",
+    "name": "Qayyumabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_sadar_lucky_star",
+    "name": "Sadar Lucky Star",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_hawksbay",
+    "name": "Hawksbay",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_maripur",
+    "name": "Maripur",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_pakistan_marine_academy",
+    "name": "Pakistan Marine Academy",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_maripur_truck_adda",
+    "name": "Maripur Truck Adda",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_maymar",
+    "name": "Maymar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_maymar_ext",
+    "name": "Maymar Ext",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_maymar_mor",
+    "name": "Maymar Mor",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_ahsanabad",
+    "name": "Ahsanabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_jamali_pull",
+    "name": "Jamali Pull",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_al_asif",
+    "name": "Al-Asif",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_cmh_malir_cantt",
+    "name": "CMH Malir Cantt",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_cantt_bazar",
+    "name": "Cantt Bazar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_checkpost_02",
+    "name": "Checkpost 02",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_tank_chowk",
+    "name": "Tank Chowk",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gold_mart",
+    "name": "Gold Mart",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_bahria_town",
+    "name": "Bahria Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_domba_goth",
+    "name": "Domba Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_karachi_toll_plaza",
+    "name": "Karachi Toll Plaza",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_checkpost_05",
+    "name": "Checkpost 05",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_checkpost_06",
+    "name": "Checkpost 06",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_quaid_e_azam_square_malir_cantt",
+    "name": "Quaid-e-Azam Square Malir Cantt",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_phase_2",
+    "name": "Phase 2",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_askari_5",
+    "name": "Askari 5",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_allahwala_chowk",
+    "name": "Allahwala Chowk",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_safoora",
+    "name": "Safoora",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kamran_chowrangi",
+    "name": "Kamran Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_millennium_mall",
+    "name": "Millennium Mall",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_bahria_university",
+    "name": "Bahria University",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_aga_khan_hospital",
+    "name": "Aga Khan Hospital",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_liaquat_national_hospital",
+    "name": "Liaquat National Hospital",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_new_town",
+    "name": "New Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_islamia_college",
+    "name": "Islamia College",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_usmania",
+    "name": "Usmania",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_malir_link_road",
+    "name": "Malir Link Road",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_old_sabzi_mandi",
+    "name": "Old Sabzi Mandi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_al_asif_square",
+    "name": "Al-Asif Square",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_dha_city",
+    "name": "DHA City",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kathore",
+    "name": "Kathore",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_model_colony_pathak",
+    "name": "Model Colony Pathak",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_numaish_chowrangi",
+    "name": "Numaish Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_guru_mandir_patel_para",
+    "name": "Guru Mandir (Patel Para)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_lasbela_chowk",
+    "name": "Lasbela Chowk",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_gul_bahar_sanitary_market",
+    "name": "Gul Bahar (Sanitary Market)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_urdu_bazaar",
+    "name": "Urdu Bazaar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_eid_gah_bagh",
+    "name": "Eid Gah Bagh",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_north_nazimabad",
+    "name": "North Nazimabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_orange_line_interchange",
+    "name": "Orange Line Interchange",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_shahrah_e_humayun",
+    "name": "Shahrah-e-Humayun",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_hyderi",
+    "name": "Hyderi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_shahrah_e_jehangir",
+    "name": "Shahrah-e-Jehangir",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_sakhi_hassan",
+    "name": "Sakhi Hassan",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_nagan_chowrangi",
+    "name": "Nagan Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_up_morr",
+    "name": "UP Morr",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_4k_chowrangi_surjani_chowrangi",
+    "name": "4K Chowrangi (Surjani Chowrangi)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_power_house_chowrangi",
+    "name": "Power House Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_road_2400_aisha_complex",
+    "name": "Road 2400 (Aisha Complex)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_road_4200_saleem_centre",
+    "name": "Road 4200 (Saleem Centre)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_kda_flats",
+    "name": "KDA Flats",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_karimi_chowrangi",
+    "name": "Karimi Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_abdullah_chowk_surjani_terminal",
+    "name": "Abdullah Chowk (Surjani Terminal)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_tmo_office_orangi_town",
+    "name": "TMO Office (Orangi Town)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_pone_panch_chowrangi",
+    "name": "Pone Panch Chowrangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_jinnah_university_for_women_5_c_nazimabad",
+    "name": "Jinnah University for Women (5-C Nazimabad)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "stop_board_office_matric_board_office",
+    "name": "Board Office (Matric Board Office)",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null,
+    "route_ids": []
+  },
+  {
+    "stop_id": "local_stop_new_sabzi_mandi",
+    "name": "New Sabzi Mandi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_maskan",
+    "name": "Maskan",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_gulshan_thana",
+    "name": "Gulshan Thana",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_gulshan_chowrangi",
+    "name": "Gulshan Chowrangi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_n_i_p_a",
+    "name": "N.I.P.A",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_university_road",
+    "name": "University Road",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_hassan_square",
+    "name": "Hassan Square",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_d_1",
+      "local_d_11",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_gharibabad",
+    "name": "Gharibabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_d_11",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_liaquatabad_no_10",
+    "name": "Liaquatabad No. 10",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_a_25",
+      "local_d_1",
+      "local_legacy_w_10",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nazimabad_no_3",
+    "name": "Nazimabad No. 3",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nazimabad_no_4",
+    "name": "Nazimabad No. 4",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_petrol_pump",
+    "name": "Petrol Pump",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_a_25",
+      "local_d_11",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nazimabad_no_1",
+    "name": "Nazimabad No. 1",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nazimabad_no_2",
+    "name": "Nazimabad No. 2",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_habib_bank",
+    "name": "Habib Bank",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_a_25",
+      "local_d_1",
+      "local_d_11",
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_maripur",
+    "name": "Maripur",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_scout_colony",
+    "name": "Scout Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_gulshan_e_maymar",
+    "name": "Gulshan-e-Maymar",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_sohrab_goth",
+    "name": "Sohrab Goth",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3",
+      "local_a_25",
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_asif_square",
+    "name": "Asif Square",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_3"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_abdullah_gabol_goth",
+    "name": "Abdullah Gabol Goth",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_al_asif_square",
+    "name": "Al-Asif Square",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_water_pump",
+    "name": "Water Pump",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25",
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_aisha_manzil",
+    "name": "Aisha Manzil",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_karimabad",
+    "name": "Karimabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25",
+      "local_w_11",
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nazimabad",
+    "name": "Nazimabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25",
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_valika_mills",
+    "name": "Valika Mills",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25",
+      "local_d_1",
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_site_police_station",
+    "name": "SITE Police Station",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_rasheedabad",
+    "name": "Rasheedabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25",
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mohajir_camp_no_7",
+    "name": "Mohajir Camp No. 7",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mohajir_camp_no_19_d",
+    "name": "Mohajir Camp No. 19-D",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_rubby_cinema",
+    "name": "Rubby Cinema",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_baloch_goth",
+    "name": "Baloch Goth",
+    "name_urdu": null,
+    "route_ids": [
+      "local_a_25"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_new_karachi_allahwala_masjid",
+    "name": "New Karachi Allahwala Masjid",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_sindhi_hotel",
+    "name": "Sindhi Hotel",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11",
+      "local_legacy_w_10",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_godhra_camp",
+    "name": "Godhra Camp",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_f_b_area",
+    "name": "F.B. Area",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_liaquatabad",
+    "name": "Liaquatabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11",
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_direct_bunder_road",
+    "name": "Direct Bunder Road",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_light_house",
+    "name": "Light House",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_taj_hotel",
+    "name": "Taj Hotel",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_boulton_market",
+    "name": "Boulton Market",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_tower",
+    "name": "Tower",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11",
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nagina_cinema",
+    "name": "Nagina Cinema",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_kemari",
+    "name": "Kemari",
+    "name_urdu": null,
+    "route_ids": [
+      "local_w_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_gulshan_e_hadeed",
+    "name": "Gulshan-e-Hadeed",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_quaidabad",
+    "name": "Quaidabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1",
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_malir",
+    "name": "Malir",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_star_gate",
+    "name": "Star Gate",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_karsaz",
+    "name": "Karsaz",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1",
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_stadium",
+    "name": "Stadium",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1",
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_manghopir_road",
+    "name": "Manghopir Road",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_metroville",
+    "name": "Metroville",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_frontier_mor",
+    "name": "Frontier Mor",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mominabad",
+    "name": "Mominabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_faqir_colony",
+    "name": "Faqir Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_abidabad",
+    "name": "Abidabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_1"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_bilal_colony",
+    "name": "Bilal Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mills_area",
+    "name": "Mills Area",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_sharafi_goth",
+    "name": "Sharafi Goth",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mansehra_colony",
+    "name": "Mansehra Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_dawood_chowrangi",
+    "name": "Dawood Chowrangi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_malir_city",
+    "name": "Malir City",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_drigh_road",
+    "name": "Drigh Road",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_habib_chowrangi",
+    "name": "Habib Chowrangi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_college_chowrangi",
+    "name": "College Chowrangi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_labour_square",
+    "name": "Labour Square",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_zam_zam_chowk",
+    "name": "Zam Zam Chowk",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_saeedabad",
+    "name": "Saeedabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11",
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mohammad_khan_colony",
+    "name": "Mohammad Khan Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_d_11"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mianwali_colony",
+    "name": "Mianwali Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_qasba_mor",
+    "name": "Qasba Mor",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_banaras_chowk",
+    "name": "Banaras Chowk",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_abdullah_college",
+    "name": "Abdullah College",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_paposh_nagar",
+    "name": "Paposh Nagar",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22",
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_abbasi_shaheed_hospital",
+    "name": "Abbasi Shaheed Hospital",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nazimabad_petrol_pump",
+    "name": "Nazimabad Petrol Pump",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_gulbahar_chowrangi",
+    "name": "Gulbahar Chowrangi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_bara_board",
+    "name": "Bara Board",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22",
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_garden",
+    "name": "Garden",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_dhobi_ghat",
+    "name": "Dhobi Ghat",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_bakra_piri",
+    "name": "Bakra Piri",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_miran_naka",
+    "name": "Miran Naka",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_agra_taj",
+    "name": "Agra Taj",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_behar_colony",
+    "name": "Behar Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_mauripur_road",
+    "name": "Mauripur Road",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_i_c_i_bridge",
+    "name": "I.C.I Bridge",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_fisheries",
+    "name": "Fisheries",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_f_22"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_sector_5_c_3",
+    "name": "Sector 5-C/3",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_kala_school",
+    "name": "Kala School",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_khayam_no_3",
+    "name": "Khayam No. 3",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_khayam_no_4",
+    "name": "Khayam No. 4",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_khayam_no_5",
+    "name": "Khayam No. 5",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nala_no_1",
+    "name": "Nala No. 1",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_u_p_society",
+    "name": "U.P. Society",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nagan_chowrangi",
+    "name": "Nagan Chowrangi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_golimar_no_2",
+    "name": "Golimar No. 2",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_golimar_no_1",
+    "name": "Golimar No. 1",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_lasbella",
+    "name": "Lasbella",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_guru_mandir",
+    "name": "Guru Mandir",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_purani_numaish",
+    "name": "Purani Numaish",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_7th_day_hospital",
+    "name": "7th Day Hospital",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_m_a_jinnah_road",
+    "name": "M.A. Jinnah Road",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_jama_cloth",
+    "name": "Jama Cloth",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_custom_house",
+    "name": "Custom House",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_west_wharf",
+    "name": "West Wharf",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_9"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_19_d_mohajir_camp",
+    "name": "19-D Mohajir Camp",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_baldia_town",
+    "name": "Baldia Town",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_graveyard_no_712",
+    "name": "Graveyard No. 7½",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_shershah",
+    "name": "Shershah",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_jehangirabad",
+    "name": "Jehangirabad",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nazimabad_chowrangi_no_1",
+    "name": "Nazimabad Chowrangi No. 1",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_power_house",
+    "name": "Power House",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_new_karachi",
+    "name": "New Karachi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_10"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_north_karachi",
+    "name": "North Karachi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_stop_no_4",
+    "name": "Stop No. 4",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_madina_colony",
+    "name": "Madina Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_d_turn_kala_school_no_2",
+    "name": "D.Turn Kala School No. 2",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_two_minutes_stop",
+    "name": "Two Minutes Stop",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_nai_abadi",
+    "name": "Nai Abadi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_qasba_colony",
+    "name": "Qasba Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_banaras_colony",
+    "name": "Banaras Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_abbasi_hospital",
+    "name": "Abbasi Hospital",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_gujarnala",
+    "name": "Gujarnala",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_saba_akhtar_road",
+    "name": "Saba Akhtar Road",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_swana_city",
+    "name": "Swana City",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_masjid_abrar",
+    "name": "Masjid Abrar",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_zia_colony",
+    "name": "Zia Colony",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_safari_park",
+    "name": "Safari Park",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_faran_centre",
+    "name": "Faran Centre",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_johar_chowrangi",
+    "name": "Johar Chowrangi",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_rabia_city",
+    "name": "Rabia City",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_pirani_centre",
+    "name": "Pirani Centre",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_ajmer_plaza",
+    "name": "Ajmer Plaza",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_pahlwan_goth",
+    "name": "Pahlwan Goth",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "local_stop_safoora_goth",
+    "name": "Safoora Goth",
+    "name_urdu": null,
+    "route_ids": [
+      "local_legacy_w_12"
+    ],
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": "Stop name and sequence are from a legacy community route list. Current existence, spelling and location are not independently verified."
+  },
+  {
+    "stop_id": "stop_new_sabzi_mandi",
+    "name": "New Sabzi Mandi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_hakeem_glass",
+    "name": "Hakeem Glass",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_labour_zone",
+    "name": "Labour Zone",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_abdullah_gabol_goth",
+    "name": "Abdullah Gabol Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_yousaf_goth",
+    "name": "Yousaf Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_sadar",
+    "name": "Sadar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_abdullah_goth",
+    "name": "Abdullah Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_gulshan_hadeed",
+    "name": "Gulshan Hadeed",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_landhi_majeed_colony_2",
+    "name": "Landhi Majeed Colony 2",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_qayoomabad",
+    "name": "Qayoomabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_itihad_town",
+    "name": "Itihad Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_bhens_colony",
+    "name": "Bhens Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_chungi_stop",
+    "name": "Chungi Stop",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_sachal_goth",
+    "name": "Sachal Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_muhajir_camp_8",
+    "name": "Muhajir Camp 8½",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_gulshan_ghazi",
+    "name": "Gulshan Ghazi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_madras_chowk",
+    "name": "Madras Chowk",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_kiran_hospital",
+    "name": "Kiran Hospital",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_mwach_goth",
+    "name": "Mwach Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_gul_city",
+    "name": "Gul City",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_safoora_chorangi",
+    "name": "Safoora Chorangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_hub_river_road",
+    "name": "Hub River Road",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_lee_market",
+    "name": "Lee Market",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_ibrahim_haidri",
+    "name": "Ibrahim Haidri",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_islam_nagar_orangi",
+    "name": "Islam Nagar Orangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_mehran_town",
+    "name": "Mehran Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_bilal_colony",
+    "name": "Bilal Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_saddar",
+    "name": "Saddar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_landhi_89",
+    "name": "Landhi 89",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_keamari",
+    "name": "Keamari",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_baba_mor",
+    "name": "Baba Mor",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_rehri_goth",
+    "name": "Rehri Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_double_road_korangi_2",
+    "name": "Double Road Korangi 2 ⅓",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_khameso_goth",
+    "name": "Khameso Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_khaibarabad",
+    "name": "Khaibarabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_new_lyari",
+    "name": "New Lyari",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_rohri_goth",
+    "name": "Rohri Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_misri_shah",
+    "name": "Misri Shah",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_fareed_colony",
+    "name": "Fareed Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_hashim_goth",
+    "name": "Hashim Goth",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_khayaban_e_shaheed",
+    "name": "Khayaban-e-Shaheed",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_bhens_colony_5_6_9",
+    "name": "Bhens Colony 5,6,9",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_muzaffarabad_colony",
+    "name": "Muzaffarabad Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_steel_town",
+    "name": "Steel Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_shireen_jinnah_colony",
+    "name": "Shireen Jinnah Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_bhains_colony",
+    "name": "Bhains Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_gulshan_e_ghazi",
+    "name": "Gulshan-e-Ghazi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_orangi_zahoor_chowk_11",
+    "name": "Orangi Zahoor Chowk 11½",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_khokhrapar",
+    "name": "Khokhrapar",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_malir_cantt",
+    "name": "Malir Cantt",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_musharaf_colony",
+    "name": "Musharaf Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_hijrat_colony",
+    "name": "Hijrat Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_khairabad",
+    "name": "Khairabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_qazafi_town",
+    "name": "Qazafi Town",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_hub_chowki",
+    "name": "Hub Chowki",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_hawksbay_beach",
+    "name": "Hawksbay Beach",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_bmdf_colony",
+    "name": "BMDF Colony",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_bhitayabad",
+    "name": "Bhitayabad",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_sultan_masjid",
+    "name": "Sultan Masjid",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_landhi_1",
+    "name": "Landhi 1",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_khuda_ki_basti",
+    "name": "Khuda Ki Basti",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_abdullah_chowk",
+    "name": "Abdullah Chowk",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_machli_chowk",
+    "name": "Machli Chowk",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_nipa_chorangi",
+    "name": "NIPA Chorangi",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  },
+  {
+    "stop_id": "stop_ned_university",
+    "name": "NED University",
+    "name_urdu": null,
+    "lat": null,
+    "lng": null,
+    "geocode_status": "not_geocoded",
+    "stop_type": "bus_stop",
+    "notes": null
+  }
+]

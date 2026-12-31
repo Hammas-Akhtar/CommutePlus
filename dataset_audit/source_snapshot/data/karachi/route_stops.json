@@ -1,0 +1,2816 @@
+[
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_khokharapar_04",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_kokharpar_04",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_suadabad",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_model_colony",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_malir_halt",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_colony_gate",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_nata_khan",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_paf_base_faisal",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_karsaz",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_nursery",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_ftc",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_regent_plaza",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_metropole_hotel",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_press_club",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_i_i_chundrigar_road",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_tower",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_ici_flyover",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_01",
+    "stop_id": "stop_dockyard",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_north_karachi",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_shafiq_mor",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_sorab_goth",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_gulshan",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_nipa",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_johar",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_cod",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_nata_khan",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_colony_gate",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_shah_faisal_colony",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_singer_chowrangi",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_korangi_05",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_nasir_jump",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_indus_hospital",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_02",
+    "stop_id": "stop_korangi_crossing",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_north_karachi",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_five_star_chowrangi",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_board_office",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_nazimabad_petrol_pump",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_essa_nagri",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_national_stadium",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_karsaz",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_nursery",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_ftc",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_kala_pull",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_akhtar_colony",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_shan_chowrangi",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_03",
+    "stop_id": "stop_nasir_jump",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_gulshan_e_hadeed",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_port_qasim_chowrangi",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_bahan_colony",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_manzil_pump",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_qaidabad",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_malir_15",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_malir_halt",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_colony_gate",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_nata_khan",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_paf_base_faisal",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_karsaz",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_nursery",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_ftc",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_regent_plaza",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_metropole_hotel",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_press_club",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_i_i_chundrigar_road",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_09",
+    "stop_id": "stop_tower",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_numaish",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_zaibunisa_street",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_zainab_market",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_metropole",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_frere_hall",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_teen_talwar",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_do_talwar",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_pak_tower",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_abdullah_shah_ghazi",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_dolmen_mall",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_clock_tower",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_khayaban_e_ittehad",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_akhtar_colony",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_korangi_crossing",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pink_10",
+    "stop_id": "stop_ibrahim_hyderi",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_north_karachi",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_shafiq_mor",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_sorab_goth",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_ayesha_manzil",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_lalukhait",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_teen_hatti",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_jahangir_road",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_guru_mandar",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_numaish",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_taj_complex",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_sindh_high_court",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_tower",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_jackson_market",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_04",
+    "stop_id": "stop_kemari",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_surjani",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_shafiq_mor",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_ziauddin_chowrangi",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_kda_chowrangi",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_mosa_colony",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_mangopir",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_site_area",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_05",
+    "stop_id": "stop_gulbai",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_gulshan_e_bihar_orangi_town",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_banaras",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_paposh_nagar",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_site_area",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_golimar",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_garden",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_pib",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_jail_road",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_bahadurabad",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_baloch_colony",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_mehmoodabad",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_manzoor_colony",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_dha_phase_1",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_shan_chowrangi",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_bilal_chowrangi",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_06",
+    "stop_id": "stop_singer_chowrangi",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_mosamiyat",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_suparco",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_gulzar_e_hijri",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_abdul_hasphani",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_gulshan_e_iqbal",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_muqa_chowk",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_shepowner",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_kati_pahari",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_orangi",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_07",
+    "stop_id": "stop_gulshan_e_ghazi_g7_stop",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_yousuf_goth",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_saeedabad",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_baldia",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_ittehad_town",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_naval_colony",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_moach_goth",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_sher_shah",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_gulbai",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_agra_taj",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_dua_restaurant",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_ici",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_08",
+    "stop_id": "stop_tower",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_mera_naka",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_agra_taj_colony",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_kpt",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_bahria_complex",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_pidc",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_punjabi_chowrangi",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_gizri",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_khayaban_e_shamsheer",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_abdullah_shah_ghazi_mazar",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_bilawal_chowrangi",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_11",
+    "stop_id": "stop_ziauddin_hospital",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_memon_goth",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_khokharapar_rcd_ground",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_kala_board",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_malir_15",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_qaidabad",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_dawood_chowrangi",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_89_chowrangi",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_landhi",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_korangi",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_korangi_crossing",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_qayyumabad",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_kala_pull",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_ftc",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_12",
+    "stop_id": "stop_sadar_lucky_star",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_hawksbay",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_maripur",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_pakistan_marine_academy",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_maripur_truck_adda",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_gulbai",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_agra_taj",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_dua_restaurant",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_ici",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_13",
+    "stop_id": "stop_tower",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_maymar",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_maymar_ext",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_maymar_mor",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_ahsanabad",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_jamali_pull",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_al_asif",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_sorab_goth",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_ayesha_manzil",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_lalukhait",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_teen_hatti",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_jahangir_road",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_guru_mandar",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_numaish",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_taj_complex",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_sindh_high_court",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_pbs_14",
+    "stop_id": "stop_tower",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_cmh_malir_cantt",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_cantt_bazar",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_checkpost_02",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_tank_chowk",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_model_colony",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_malir_halt",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_colony_gate",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_nata_khan",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_paf_base_faisal",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_karsaz",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_nursery",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_ftc",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_kala_pull",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_gold_mart",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_akhtar_colony",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_khayaban_e_ittehad",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_clock_tower",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_01",
+    "stop_id": "stop_dolmen_mall",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_bahria_town",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_domba_goth",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_karachi_toll_plaza",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_checkpost_05",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_checkpost_06",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_tank_chowk",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_model_colony",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_02",
+    "stop_id": "stop_malir_halt",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_quaid_e_azam_square_malir_cantt",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_phase_2",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_askari_5",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_allahwala_chowk",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_checkpost_05",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_safoora",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_mosamiyat",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_kamran_chowrangi",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_johar",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_millennium_mall",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_bahria_university",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_aga_khan_hospital",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_liaquat_national_hospital",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_new_town",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_islamia_college",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_03",
+    "stop_id": "stop_numaish",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_bahria_town",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_usmania",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_domba_goth",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_karachi_toll_plaza",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_malir_link_road",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_old_sabzi_mandi",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_maymar_mor",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_al_asif_square",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_sorab_goth",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_04",
+    "stop_id": "stop_ayesha_manzil",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_dha_city",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_kathore",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_usmania",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_domba_goth",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_karachi_toll_plaza",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_malir_link_road",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_old_sabzi_mandi",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_maymar_mor",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_al_asif_square",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_ev_05",
+    "stop_id": "stop_sorab_goth",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_model_colony",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_model_colony_pathak",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_malir_halt",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_colony_gate",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_nata_khan",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_paf_base_faisal",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_karsaz",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_nursery",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_ftc",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_regent_plaza",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_metropole_hotel",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_press_club",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_i_i_chundrigar_road",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_double_decker_01",
+    "stop_id": "stop_tower",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_numaish_chowrangi",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_guru_mandir_patel_para",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_lasbela_chowk",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_gul_bahar_sanitary_market",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_urdu_bazaar",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_eid_gah_bagh",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_north_nazimabad",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_orange_line_interchange",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_shahrah_e_humayun",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_hyderi",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_shahrah_e_jehangir",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_sakhi_hassan",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_nagan_chowrangi",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_up_morr",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_north_karachi",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_4k_chowrangi_surjani_chowrangi",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_power_house_chowrangi",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_road_2400_aisha_complex",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_road_4200_saleem_centre",
+    "sequence": 19,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_kda_flats",
+    "sequence": 20,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_karimi_chowrangi",
+    "sequence": 21,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_green_line",
+    "stop_id": "stop_abdullah_chowk_surjani_terminal",
+    "sequence": 22,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_orange_line",
+    "stop_id": "stop_tmo_office_orangi_town",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_orange_line",
+    "stop_id": "stop_pone_panch_chowrangi",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_orange_line",
+    "stop_id": "stop_jinnah_university_for_women_5_c_nazimabad",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "khi_orange_line",
+    "stop_id": "stop_board_office_matric_board_office",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_new_sabzi_mandi",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_maskan",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_gulshan_thana",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_gulshan_chowrangi",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_n_i_p_a",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_university_road",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_hassan_square",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_gharibabad",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_liaquatabad_no_10",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_nazimabad_no_3",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_nazimabad_no_4",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_petrol_pump",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_nazimabad_no_1",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_nazimabad_no_2",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_habib_bank",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_maripur",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_scout_colony",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_gulshan_e_maymar",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_sohrab_goth",
+    "sequence": 19,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_asif_square",
+    "sequence": 20,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_3",
+    "stop_id": "local_stop_new_sabzi_mandi",
+    "sequence": 21,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_abdullah_gabol_goth",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_gulshan_e_maymar",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_al_asif_square",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_sohrab_goth",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_water_pump",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_aisha_manzil",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_karimabad",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_liaquatabad_no_10",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_nazimabad",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_petrol_pump",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_habib_bank",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_valika_mills",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_site_police_station",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_rasheedabad",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_mohajir_camp_no_7",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_mohajir_camp_no_19_d",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_rubby_cinema",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_a_25",
+    "stop_id": "local_stop_baloch_goth",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_new_karachi_allahwala_masjid",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_sindhi_hotel",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_godhra_camp",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_f_b_area",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_karimabad",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_liaquatabad",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_direct_bunder_road",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_light_house",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_taj_hotel",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_boulton_market",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_tower",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_nagina_cinema",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_w_11",
+    "stop_id": "local_stop_kemari",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_gulshan_e_hadeed",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_quaidabad",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_malir",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_star_gate",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_karsaz",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_stadium",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_hassan_square",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_liaquatabad_no_10",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_nazimabad_no_2",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_habib_bank",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_manghopir_road",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_valika_mills",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_metroville",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_frontier_mor",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_mominabad",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_faqir_colony",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_1",
+    "stop_id": "local_stop_abidabad",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_bilal_colony",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_mills_area",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_sharafi_goth",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_mansehra_colony",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_dawood_chowrangi",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_quaidabad",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_malir_city",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_drigh_road",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_karsaz",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_stadium",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_hassan_square",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_gharibabad",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_liaquatabad",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_petrol_pump",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_nazimabad",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_habib_bank",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_valika_mills",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_habib_chowrangi",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_college_chowrangi",
+    "sequence": 19,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_labour_square",
+    "sequence": 20,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_rasheedabad",
+    "sequence": 21,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_zam_zam_chowk",
+    "sequence": 22,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_saeedabad",
+    "sequence": 23,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_d_11",
+    "stop_id": "local_stop_mohammad_khan_colony",
+    "sequence": 24,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_mianwali_colony",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_qasba_mor",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_banaras_chowk",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_abdullah_college",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_paposh_nagar",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_abbasi_shaheed_hospital",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_nazimabad_petrol_pump",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_gulbahar_chowrangi",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_bara_board",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_garden",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_dhobi_ghat",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_bakra_piri",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_miran_naka",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_agra_taj",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_behar_colony",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_mauripur_road",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_i_c_i_bridge",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_f_22",
+    "stop_id": "local_stop_fisheries",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_sector_5_c_3",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_kala_school",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_khayam_no_3",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_khayam_no_4",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_khayam_no_5",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_nala_no_1",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_u_p_society",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_nagan_chowrangi",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_golimar_no_2",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_golimar_no_1",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_lasbella",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_guru_mandir",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_purani_numaish",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_7th_day_hospital",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_m_a_jinnah_road",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_jama_cloth",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_tower",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_custom_house",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_9",
+    "stop_id": "local_stop_west_wharf",
+    "sequence": 19,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_saeedabad",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_19_d_mohajir_camp",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_baldia_town",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_graveyard_no_712",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_shershah",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_habib_bank",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_bara_board",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_jehangirabad",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_nazimabad_chowrangi_no_1",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_liaquatabad_no_10",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_karimabad",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_water_pump",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_sohrab_goth",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_power_house",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_sindhi_hotel",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_10",
+    "stop_id": "local_stop_new_karachi",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_north_karachi",
+    "sequence": 1,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_stop_no_4",
+    "sequence": 2,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_madina_colony",
+    "sequence": 3,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_sindhi_hotel",
+    "sequence": 4,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_d_turn_kala_school_no_2",
+    "sequence": 5,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_two_minutes_stop",
+    "sequence": 6,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_nai_abadi",
+    "sequence": 7,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_manghopir_road",
+    "sequence": 8,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_qasba_colony",
+    "sequence": 9,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_banaras_colony",
+    "sequence": 10,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_abdullah_college",
+    "sequence": 11,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_paposh_nagar",
+    "sequence": 12,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_abbasi_hospital",
+    "sequence": 13,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_petrol_pump",
+    "sequence": 14,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_gujarnala",
+    "sequence": 15,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_liaquatabad_no_10",
+    "sequence": 16,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_gharibabad",
+    "sequence": 17,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_hassan_square",
+    "sequence": 18,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_saba_akhtar_road",
+    "sequence": 19,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_swana_city",
+    "sequence": 20,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_masjid_abrar",
+    "sequence": 21,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_zia_colony",
+    "sequence": 22,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_gulshan_chowrangi",
+    "sequence": 23,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_n_i_p_a",
+    "sequence": 24,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_safari_park",
+    "sequence": 25,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_faran_centre",
+    "sequence": 26,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_johar_chowrangi",
+    "sequence": 27,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_rabia_city",
+    "sequence": 28,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_pirani_centre",
+    "sequence": 29,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_ajmer_plaza",
+    "sequence": 30,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_pahlwan_goth",
+    "sequence": 31,
+    "direction": "outbound"
+  },
+  {
+    "route_id": "local_legacy_w_12",
+    "stop_id": "local_stop_safoora_goth",
+    "sequence": 32,
+    "direction": "outbound"
+  }
+]

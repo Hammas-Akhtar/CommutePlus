@@ -1,0 +1,85 @@
+{
+  "scope": "Prioritized acquisition plan for the supplied dataset. Source suggestions are leads, with access and reuse subject to confirmation.",
+  "requirements": [
+    {
+      "priority": 1,
+      "component": "Verified local stop patterns",
+      "features": ["Journey planning", "Route discovery", "Boarding and alighting"],
+      "fields": ["route_id", "pattern_id", "direction", "stop_id", "stop_sequence", "pickup_allowed", "dropoff_allowed", "source_id", "verified_at", "valid_from", "valid_to"],
+      "sources": ["SMTA and operating companies", "Field surveys for informal services"],
+      "acceptance": "Every pattern has at least two ordered, resolvable stops, verified direction and boarding rules; record gaps explicitly."
+    },
+    {
+      "priority": 2,
+      "component": "Stop coordinates and route geometry",
+      "features": ["Maps", "Nearby stops", "Walking and transfers", "Distance"],
+      "fields": ["stop_id", "latitude", "longitude", "coordinate_source", "accuracy_m", "verified_at", "shape_id", "shape_point_sequence", "shape_latitude", "shape_longitude"],
+      "sources": ["Authority or operator GIS", "Field GPS surveys", "Licensed map data"],
+      "acceptance": "Coordinates are checked against the service area and stop identity. Shapes follow the actual alignment and have provenance."
+    },
+    {
+      "priority": 3,
+      "component": "Local trips and service calendars",
+      "features": ["Timetables", "Journey duration", "Time-aware routing"],
+      "fields": ["trip_id", "pattern_id", "service_id", "stop_id", "stop_sequence", "arrival_time", "departure_time", "weekday_flags", "start_date", "end_date", "exception_date", "exception_type", "timezone"],
+      "sources": ["Operators and SMTA", "Published GTFS Schedule feed if available", "Observed headways with dated survey methods"],
+      "acceptance": "Trips and calendars resolve to patterns; times are ordered and service dates are valid. Observed headways remain labelled estimates."
+    },
+    {
+      "priority": 4,
+      "component": "Pedestrian and transfer network",
+      "features": ["Walking directions", "Transfer planning", "Multimodal journeys"],
+      "fields": ["from_stop_id", "to_stop_id", "walk_distance_m", "minimum_transfer_seconds", "path_geometry", "accessibility", "transfer_type", "source_id"],
+      "sources": ["Transport authority and station surveys", "Licensed pedestrian network", "Walking routing provider"],
+      "acceptance": "Validate safe, accessible paths and platform relationships. Do not infer transfers from corridor overlap alone."
+    },
+    {
+      "priority": 5,
+      "component": "Verified fares",
+      "features": ["Fare estimates", "Intercity pricing"],
+      "fields": ["fare_id", "operator_id", "route_id", "currency", "amount", "fare_rule", "zone_or_distance_band", "service_class", "valid_from", "valid_to", "source_id"],
+      "sources": ["Operator tariff publications", "SMTA fare notices", "Authorized date-specific intercity inventory"],
+      "acceptance": "Applicable fare rules and effective dates are documented. Generic and historical estimates remain separate."
+    },
+    {
+      "priority": 6,
+      "component": "Intercity service inventory",
+      "features": ["Intercity schedules", "Availability", "Booking"],
+      "fields": ["service_id", "operator_id", "origin_city_id", "destination_city_id", "origin_terminal_id", "destination_terminal_id", "departure_datetime", "arrival_datetime", "service_date", "service_class", "price_pkr", "availability", "last_checked_at"],
+      "sources": ["Operator agreements", "Operator-approved booking or inventory feeds", "Terminal management with operator confirmation"],
+      "acceptance": "For a requested date, each offer has a confirmed operator, terminals, time zone, times and freshness. Booking remains Coming Soon until integration is authorized and tested."
+    },
+    {
+      "priority": 7,
+      "component": "Intercity terminals and city identifiers",
+      "features": ["City selection", "Terminal directions"],
+      "fields": ["city_id", "canonical_name", "aliases", "terminal_id", "city_id", "address", "latitude", "longitude", "operator_id", "source_id"],
+      "sources": ["Operator terminal directories", "Terminal authorities", "Field verification"],
+      "acceptance": "Resolve aliases and distinguish Tando Adam from Tando Allahyar. Verify terminal coordinates and service links."
+    },
+    {
+      "priority": 8,
+      "component": "Live vehicle feed",
+      "features": ["Live bus tracking", "Journey progress"],
+      "fields": ["vehicle_id", "trip_id", "latitude", "longitude", "timestamp", "current_stop_sequence", "trip_update"],
+      "sources": ["Authorized operator AVL feed", "GTFS Realtime if supplied"],
+      "acceptance": "Positions are timestamped, matched to trips and suppressed when stale."
+    },
+    {
+      "priority": 9,
+      "component": "Mobile location and map services",
+      "features": ["Current location", "Map visualization", "Navigation"],
+      "fields": ["device_location_permission", "latitude", "longitude", "accuracy_m", "timestamp"],
+      "sources": ["Mobile operating system location services", "Map SDK and licensed map tiles"],
+      "acceptance": "Location is permission-based, accuracy is shown where relevant and manual selection remains usable."
+    },
+    {
+      "priority": 10,
+      "component": "Provenance and reuse permissions",
+      "features": ["Commercial deployment", "All data-backed features"],
+      "fields": ["source_id", "source_url", "publisher", "retrieved_at", "license", "attribution", "permission_scope", "verification_status", "dataset_version"],
+      "sources": ["Each source publisher", "Written permissions and operator agreements"],
+      "acceptance": "Record applicable reuse terms and attribution per source. Confirm commercial use and redistribution rights before release."
+    }
+  ]
+}

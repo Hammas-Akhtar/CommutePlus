@@ -1,0 +1,167 @@
+{
+  "smta_route_map": {
+    "name": "Sindh Mass Transit Authority - Karachi/Provincial Route Map",
+    "url": "https://www.smta.gos.pk/route-map",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30",
+    "notes": "Current public route directory; route map page itself notes some map data courtesy of Think Transportation and does not authenticate third-party service data."
+  },
+  "smta_pink_01": {
+    "name": "SMTA Route 01 Pink Bus",
+    "url": "https://www.smta.gos.pk/routes/1",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pink_02": {
+    "name": "SMTA Route 02 Pink Bus",
+    "url": "https://www.smta.gos.pk/routes/2",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pink_03": {
+    "name": "SMTA Route 03 Pink Bus",
+    "url": "https://www.smta.gos.pk/routes/3",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pink_09": {
+    "name": "SMTA Route 09 Pink Bus",
+    "url": "https://www.smta.gos.pk/routes/9",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pink_10": {
+    "name": "SMTA Route 10 Pink Bus",
+    "url": "https://www.smta.gos.pk/routes/10",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_04": {
+    "name": "SMTA Route 04 People Bus",
+    "url": "https://www.smta.gos.pk/routes/4",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_05": {
+    "name": "SMTA Route 05 People Bus",
+    "url": "https://www.smta.gos.pk/routes/5",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_06": {
+    "name": "SMTA Route 06 People Bus",
+    "url": "https://www.smta.gos.pk/routes/6",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_07": {
+    "name": "SMTA Route 07 People Bus",
+    "url": "https://www.smta.gos.pk/routes/7",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_08": {
+    "name": "SMTA Route 08 People Bus",
+    "url": "https://www.smta.gos.pk/routes/8",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_11": {
+    "name": "SMTA Route 11 People Bus",
+    "url": "https://www.smta.gos.pk/routes/11",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_12": {
+    "name": "SMTA Route 12 People Bus",
+    "url": "https://www.smta.gos.pk/routes/12",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_13": {
+    "name": "SMTA Route 13 People Bus",
+    "url": "https://www.smta.gos.pk/routes/13",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "smta_pbs_14": {
+    "name": "SMTA Route 14 People Bus",
+    "url": "https://www.smta.gos.pk/routes/14",
+    "source_type": "government_official",
+    "accessed_on": "2026-12-30"
+  },
+  "rasta_local": {
+    "name": "RastaYaar Karachi Local Bus & Coach Directory",
+    "url": "https://www.rastayaar.com/routes/local_bus",
+    "source_type": "community_directory",
+    "accessed_on": "2026-12-30",
+    "notes": "47 listed routes; community guide, not official real-time operations data. Fare estimates Rs 30-150."
+  },
+  "rasta_mini": {
+    "name": "RastaYaar Mini Bus Directory",
+    "url": "https://www.rastayaar.com/routes/mini_bus",
+    "source_type": "community_directory",
+    "accessed_on": "2026-12-30"
+  },
+  "workbook": {
+    "name": "User-provided Karachi_Local_Buses_Route_Dataset(1).xlsx",
+    "url": null,
+    "source_type": "user_provided_workbook",
+    "accessed_on": "2026-12-30",
+    "notes": "Original workbook route directory and detailed stop sequence sheets; detailed stop sequences are legacy/community-derived."
+  },
+  "pide_unstructured": {
+    "name": "RASTA/PIDE - At the Crossroads of Reform and Survival: The Unstructured Bus System of Karachi (2026)",
+    "url": "https://rasta.pide.org.pk/wp-content/uploads/07-442-zaineb-conference-paper-31-03-2026.pdf",
+    "source_type": "research_paper_fieldwork",
+    "accessed_on": "2026-12-30",
+    "notes": "Research reports unstructured bus and Qingqi network mapping; some route overlays and operational observations; not a current live service feed."
+  },
+  "daewoo_terminals": {
+    "name": "Daewoo Express Official Terminals",
+    "url": "https://daewoo.com.pk/Home/Terminals",
+    "source_type": "operator_official",
+    "accessed_on": "2026-12-30"
+  },
+  "daewoo_khi_hyd": {
+    "name": "Daewoo Express Karachi-Hyderabad route information",
+    "url": "https://daewooexpress.pk/routes/karachi-to-hyderabad/",
+    "source_type": "operator_route_page",
+    "accessed_on": "2026-12-30",
+    "notes": "Terminal addresses and booking instructions; dynamic fares/departures must be checked at booking."
+  },
+  "merimanzil_tando_adam": {
+    "name": "Meri Manzil Karachi-Tando Adam route listing",
+    "url": "https://merimanzil.pk/bus-tickets/karachi-to-tando-adam",
+    "source_type": "booking_platform_route_listing",
+    "accessed_on": "2026-12-30",
+    "notes": "225 km; via Hyderabad; no operator departure times published; fare/seats at counter."
+  },
+  "merimanzil_destinations": {
+    "name": "Meri Manzil Karachi departure destination directory",
+    "url": "https://merimanzil.pk/",
+    "source_type": "booking_platform_directory",
+    "accessed_on": "2026-12-30",
+    "notes": "Destination directory is not a guarantee that every operator serves every destination daily."
+  },
+  "tando_allahyar_listing": {
+    "name": "Karachi-Tando Allahyar operator and fare listing",
+    "url": "https://sastaticketprice.com/karachi-to-tando-allahyar-ticket-price/",
+    "source_type": "third_party_booking_listing",
+    "accessed_on": "2026-12-30",
+    "notes": "Tando Allahyar is not Tando Adam; kept as a separate destination. Indicative prices only."
+  },
+  "mofa_operators": {
+    "name": "Pakistan Ministry of Foreign Affairs - Travel Information, Bus Companies",
+    "url": "https://mofa.gov.pk/travel-information-5",
+    "source_type": "government_directory",
+    "accessed_on": "2026-12-30"
+  },
+  "user_supplied_deepseek_excerpt": {
+    "name": "User-supplied DeepSeek research excerpt for CommutePlus",
+    "url": null,
+    "source_type": "user_provided_research_handoff",
+    "accessed_on": "2026-12-30",
+    "notes": "Used for Green Line and Orange Line stop sequences and reported fare figures where SMTA route pages did not publish those details."
+  }
+}

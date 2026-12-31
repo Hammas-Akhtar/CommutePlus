@@ -1,0 +1,3594 @@
+{
+  "cities": [
+    {
+      "id": "karachi",
+      "name": "Karachi",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur",
+      "name": "Sukkur",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan",
+      "name": "Multan",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad",
+      "name": "Faisalabad",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore",
+      "name": "Lahore",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi",
+      "name": "Rawalpindi",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad",
+      "name": "Islamabad",
+      "dataStatus": "demo"
+    }
+  ],
+  "areas": [
+    {
+      "id": "north",
+      "name": "North Nazimabad",
+      "cityId": "karachi",
+      "stopId": "north",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "gulshan",
+      "name": "Gulshan-e-Iqbal",
+      "cityId": "karachi",
+      "stopId": "gulshan",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "university",
+      "name": "University Road",
+      "cityId": "karachi",
+      "stopId": "university",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "saddar",
+      "name": "Saddar",
+      "cityId": "karachi",
+      "stopId": "saddar",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "clifton",
+      "name": "Clifton",
+      "cityId": "karachi",
+      "stopId": "clifton",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "dha",
+      "name": "DHA",
+      "cityId": "karachi",
+      "stopId": "dha",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "malir",
+      "name": "Malir Cantt",
+      "cityId": "karachi",
+      "stopId": "malir",
+      "dataStatus": "demo"
+    }
+  ],
+  "locations": [
+    {
+      "id": "north",
+      "areaId": "north",
+      "name": "North Nazimabad",
+      "point": [
+        131,
+        149
+      ],
+      "geo": [
+        24.935,
+        67.047
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "gulshan",
+      "areaId": "gulshan",
+      "name": "Gulshan-e-Iqbal",
+      "point": [
+        416,
+        149
+      ],
+      "geo": [
+        24.922,
+        67.086
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "university",
+      "areaId": "university",
+      "name": "University Road",
+      "point": [
+        706,
+        149
+      ],
+      "geo": [
+        24.941,
+        67.116
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "saddar",
+      "areaId": "saddar",
+      "name": "Saddar",
+      "point": [
+        266,
+        334
+      ],
+      "geo": [
+        24.86,
+        67.028
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "clifton",
+      "areaId": "clifton",
+      "name": "Clifton",
+      "point": [
+        101,
+        509
+      ],
+      "geo": [
+        24.813,
+        67.03
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "dha",
+      "areaId": "dha",
+      "name": "DHA",
+      "point": [
+        551,
+        509
+      ],
+      "geo": [
+        24.802,
+        67.075
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "malir",
+      "areaId": "malir",
+      "name": "Malir Cantt",
+      "point": [
+        821,
+        334
+      ],
+      "geo": [
+        24.894,
+        67.203
+      ],
+      "dataStatus": "demo"
+    }
+  ],
+  "stops": [
+    {
+      "id": "north",
+      "name": "North Garden Stop",
+      "point": [
+        155,
+        125
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "gulshan",
+      "name": "Gulshan Square Stop",
+      "point": [
+        440,
+        125
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "university",
+      "name": "University Gate Stop",
+      "point": [
+        730,
+        125
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "saddar",
+      "name": "Saddar Market Stop",
+      "point": [
+        290,
+        310
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "clifton",
+      "name": "Clifton Garden Stop",
+      "point": [
+        125,
+        485
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "dha",
+      "name": "DHA Plaza Stop",
+      "point": [
+        575,
+        485
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "malir",
+      "name": "Malir Gate Stop",
+      "point": [
+        845,
+        310
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "civic",
+      "name": "Civic Interchange",
+      "point": [
+        575,
+        310
+      ],
+      "dataStatus": "demo"
+    }
+  ],
+  "walks": [
+    {
+      "id": "walk-north",
+      "locationId": "north",
+      "stopId": "north",
+      "meters": 320,
+      "minutes": 4,
+      "points": [
+        [
+          131,
+          149
+        ],
+        [
+          155,
+          149
+        ],
+        [
+          155,
+          125
+        ]
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "walk-gulshan",
+      "locationId": "gulshan",
+      "stopId": "gulshan",
+      "meters": 320,
+      "minutes": 4,
+      "points": [
+        [
+          416,
+          149
+        ],
+        [
+          440,
+          149
+        ],
+        [
+          440,
+          125
+        ]
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "walk-university",
+      "locationId": "university",
+      "stopId": "university",
+      "meters": 320,
+      "minutes": 4,
+      "points": [
+        [
+          706,
+          149
+        ],
+        [
+          730,
+          149
+        ],
+        [
+          730,
+          125
+        ]
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "walk-saddar",
+      "locationId": "saddar",
+      "stopId": "saddar",
+      "meters": 320,
+      "minutes": 4,
+      "points": [
+        [
+          266,
+          334
+        ],
+        [
+          290,
+          334
+        ],
+        [
+          290,
+          310
+        ]
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "walk-clifton",
+      "locationId": "clifton",
+      "stopId": "clifton",
+      "meters": 320,
+      "minutes": 4,
+      "points": [
+        [
+          101,
+          509
+        ],
+        [
+          125,
+          509
+        ],
+        [
+          125,
+          485
+        ]
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "walk-dha",
+      "locationId": "dha",
+      "stopId": "dha",
+      "meters": 320,
+      "minutes": 4,
+      "points": [
+        [
+          551,
+          509
+        ],
+        [
+          575,
+          509
+        ],
+        [
+          575,
+          485
+        ]
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "walk-malir",
+      "locationId": "malir",
+      "stopId": "malir",
+      "meters": 320,
+      "minutes": 4,
+      "points": [
+        [
+          821,
+          334
+        ],
+        [
+          845,
+          334
+        ],
+        [
+          845,
+          310
+        ]
+      ],
+      "dataStatus": "demo"
+    }
+  ],
+  "modes": [
+    {
+      "id": "brt",
+      "name": "BRT",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "bus",
+      "name": "Public bus",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "pink",
+      "name": "Pink bus",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "mini",
+      "name": "Minibus",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "qingqi",
+      "name": "Qingqi",
+      "dataStatus": "demo"
+    }
+  ],
+  "routes": [
+    {
+      "id": "blue",
+      "name": "Blue Corridor",
+      "modeId": "brt",
+      "fare": 65,
+      "stopIds": [
+        "north",
+        "gulshan",
+        "civic",
+        "dha"
+      ],
+      "segments": [
+        {
+          "from": "north",
+          "to": "gulshan",
+          "points": [
+            [
+              155,
+              125
+            ],
+            [
+              440,
+              125
+            ]
+          ],
+          "minutes": 12,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "gulshan",
+          "to": "civic",
+          "points": [
+            [
+              440,
+              125
+            ],
+            [
+              575,
+              125
+            ],
+            [
+              575,
+              310
+            ]
+          ],
+          "minutes": 14,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "civic",
+          "to": "dha",
+          "points": [
+            [
+              575,
+              310
+            ],
+            [
+              575,
+              485
+            ]
+          ],
+          "minutes": 8,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "garden",
+      "name": "Garden Loop",
+      "modeId": "bus",
+      "fare": 45,
+      "stopIds": [
+        "clifton",
+        "saddar",
+        "civic",
+        "malir"
+      ],
+      "segments": [
+        {
+          "from": "clifton",
+          "to": "saddar",
+          "points": [
+            [
+              125,
+              485
+            ],
+            [
+              290,
+              485
+            ],
+            [
+              290,
+              310
+            ]
+          ],
+          "minutes": 15,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "saddar",
+          "to": "civic",
+          "points": [
+            [
+              290,
+              310
+            ],
+            [
+              575,
+              310
+            ]
+          ],
+          "minutes": 12,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "civic",
+          "to": "malir",
+          "points": [
+            [
+              575,
+              310
+            ],
+            [
+              845,
+              310
+            ]
+          ],
+          "minutes": 12,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "express",
+      "name": "Garden Express",
+      "modeId": "pink",
+      "fare": 75,
+      "stopIds": [
+        "north",
+        "saddar",
+        "clifton"
+      ],
+      "segments": [
+        {
+          "from": "north",
+          "to": "saddar",
+          "points": [
+            [
+              155,
+              125
+            ],
+            [
+              290,
+              125
+            ],
+            [
+              290,
+              310
+            ]
+          ],
+          "minutes": 14,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "saddar",
+          "to": "clifton",
+          "points": [
+            [
+              290,
+              310
+            ],
+            [
+              125,
+              310
+            ],
+            [
+              125,
+              485
+            ]
+          ],
+          "minutes": 15,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "university",
+      "name": "University Connector",
+      "modeId": "bus",
+      "fare": 50,
+      "stopIds": [
+        "gulshan",
+        "university",
+        "malir"
+      ],
+      "segments": [
+        {
+          "from": "gulshan",
+          "to": "university",
+          "points": [
+            [
+              440,
+              125
+            ],
+            [
+              730,
+              125
+            ]
+          ],
+          "minutes": 13,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "university",
+          "to": "malir",
+          "points": [
+            [
+              730,
+              125
+            ],
+            [
+              845,
+              125
+            ],
+            [
+              845,
+              310
+            ]
+          ],
+          "minutes": 13,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "pink",
+      "name": "Plaza Link",
+      "modeId": "pink",
+      "fare": 60,
+      "stopIds": [
+        "saddar",
+        "civic",
+        "dha"
+      ],
+      "segments": [
+        {
+          "from": "saddar",
+          "to": "civic",
+          "points": [
+            [
+              290,
+              310
+            ],
+            [
+              575,
+              310
+            ]
+          ],
+          "minutes": 12,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "civic",
+          "to": "dha",
+          "points": [
+            [
+              575,
+              310
+            ],
+            [
+              575,
+              485
+            ]
+          ],
+          "minutes": 8,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "mini",
+      "name": "Neighbourhood Mini",
+      "modeId": "mini",
+      "fare": 35,
+      "stopIds": [
+        "gulshan",
+        "saddar",
+        "dha"
+      ],
+      "segments": [
+        {
+          "from": "gulshan",
+          "to": "saddar",
+          "points": [
+            [
+              440,
+              125
+            ],
+            [
+              290,
+              125
+            ],
+            [
+              290,
+              310
+            ]
+          ],
+          "minutes": 15,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "saddar",
+          "to": "dha",
+          "points": [
+            [
+              290,
+              310
+            ],
+            [
+              575,
+              310
+            ],
+            [
+              575,
+              485
+            ]
+          ],
+          "minutes": 20,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "qingqi",
+      "name": "Civic Qingqi",
+      "modeId": "qingqi",
+      "fare": 30,
+      "stopIds": [
+        "civic",
+        "malir"
+      ],
+      "segments": [
+        {
+          "from": "civic",
+          "to": "malir",
+          "points": [
+            [
+              575,
+              310
+            ],
+            [
+              845,
+              310
+            ]
+          ],
+          "minutes": 12,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "crosstown",
+      "name": "Crosstown Shuttle",
+      "modeId": "mini",
+      "fare": 40,
+      "stopIds": [
+        "clifton",
+        "saddar",
+        "gulshan"
+      ],
+      "segments": [
+        {
+          "from": "clifton",
+          "to": "saddar",
+          "points": [
+            [
+              125,
+              485
+            ],
+            [
+              290,
+              485
+            ],
+            [
+              290,
+              310
+            ]
+          ],
+          "minutes": 15,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "saddar",
+          "to": "gulshan",
+          "points": [
+            [
+              290,
+              310
+            ],
+            [
+              440,
+              310
+            ],
+            [
+              440,
+              125
+            ]
+          ],
+          "minutes": 15,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "campus",
+      "name": "Campus Connector",
+      "modeId": "mini",
+      "fare": 55,
+      "stopIds": [
+        "north",
+        "gulshan",
+        "university",
+        "malir"
+      ],
+      "segments": [
+        {
+          "from": "north",
+          "to": "gulshan",
+          "points": [
+            [
+              155,
+              125
+            ],
+            [
+              440,
+              125
+            ]
+          ],
+          "minutes": 12,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "gulshan",
+          "to": "university",
+          "points": [
+            [
+              440,
+              125
+            ],
+            [
+              730,
+              125
+            ]
+          ],
+          "minutes": 13,
+          "dataStatus": "demo"
+        },
+        {
+          "from": "university",
+          "to": "malir",
+          "points": [
+            [
+              730,
+              125
+            ],
+            [
+              845,
+              125
+            ],
+            [
+              845,
+              310
+            ]
+          ],
+          "minutes": 13,
+          "dataStatus": "demo"
+        }
+      ],
+      "bidirectional": true,
+      "dataStatus": "demo"
+    }
+  ],
+  "transfers": [
+    {
+      "id": "transfer-north",
+      "stopId": "north",
+      "minutes": 4,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "transfer-gulshan",
+      "stopId": "gulshan",
+      "minutes": 4,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "transfer-university",
+      "stopId": "university",
+      "minutes": 4,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "transfer-saddar",
+      "stopId": "saddar",
+      "minutes": 4,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "transfer-clifton",
+      "stopId": "clifton",
+      "minutes": 4,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "transfer-dha",
+      "stopId": "dha",
+      "minutes": 4,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "transfer-malir",
+      "stopId": "malir",
+      "minutes": 4,
+      "dataStatus": "demo"
+    },
+    {
+      "id": "transfer-civic",
+      "stopId": "civic",
+      "minutes": 4,
+      "dataStatus": "demo"
+    }
+  ],
+  "operators": [
+    {
+      "id": "crescent",
+      "name": "Crescent Coach",
+      "mode": "Coach",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "saffron",
+      "name": "Saffron Express",
+      "mode": "Executive coach",
+      "dataStatus": "demo"
+    }
+  ],
+  "seatLayouts": [
+    {
+      "id": "coach-40",
+      "rows": 10,
+      "seatsPerSide": 2,
+      "dataStatus": "demo"
+    }
+  ],
+  "trips": [
+    {
+      "id": "karachi-hyderabad-crescent",
+      "from": "karachi",
+      "to": "hyderabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-hyderabad-saffron",
+      "from": "karachi",
+      "to": "hyderabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-sukkur-crescent",
+      "from": "karachi",
+      "to": "sukkur",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-sukkur-saffron",
+      "from": "karachi",
+      "to": "sukkur",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-multan-crescent",
+      "from": "karachi",
+      "to": "multan",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-multan-saffron",
+      "from": "karachi",
+      "to": "multan",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-faisalabad-crescent",
+      "from": "karachi",
+      "to": "faisalabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-faisalabad-saffron",
+      "from": "karachi",
+      "to": "faisalabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-lahore-crescent",
+      "from": "karachi",
+      "to": "lahore",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 990,
+      "durationMinutes": 600,
+      "fare": 3050,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-lahore-saffron",
+      "from": "karachi",
+      "to": "lahore",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1455,
+      "durationMinutes": 615,
+      "fare": 3300,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-rawalpindi-crescent",
+      "from": "karachi",
+      "to": "rawalpindi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 1095,
+      "durationMinutes": 705,
+      "fare": 3500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-rawalpindi-saffron",
+      "from": "karachi",
+      "to": "rawalpindi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1560,
+      "durationMinutes": 720,
+      "fare": 3750,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-islamabad-crescent",
+      "from": "karachi",
+      "to": "islamabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 1200,
+      "durationMinutes": 810,
+      "fare": 3950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "karachi-islamabad-saffron",
+      "from": "karachi",
+      "to": "islamabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1665,
+      "durationMinutes": 825,
+      "fare": 4200,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-karachi-crescent",
+      "from": "hyderabad",
+      "to": "karachi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-karachi-saffron",
+      "from": "hyderabad",
+      "to": "karachi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-sukkur-crescent",
+      "from": "hyderabad",
+      "to": "sukkur",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-sukkur-saffron",
+      "from": "hyderabad",
+      "to": "sukkur",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-multan-crescent",
+      "from": "hyderabad",
+      "to": "multan",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-multan-saffron",
+      "from": "hyderabad",
+      "to": "multan",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-faisalabad-crescent",
+      "from": "hyderabad",
+      "to": "faisalabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-faisalabad-saffron",
+      "from": "hyderabad",
+      "to": "faisalabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-lahore-crescent",
+      "from": "hyderabad",
+      "to": "lahore",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-lahore-saffron",
+      "from": "hyderabad",
+      "to": "lahore",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-rawalpindi-crescent",
+      "from": "hyderabad",
+      "to": "rawalpindi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 990,
+      "durationMinutes": 600,
+      "fare": 3050,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-rawalpindi-saffron",
+      "from": "hyderabad",
+      "to": "rawalpindi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1455,
+      "durationMinutes": 615,
+      "fare": 3300,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-islamabad-crescent",
+      "from": "hyderabad",
+      "to": "islamabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 1095,
+      "durationMinutes": 705,
+      "fare": 3500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "hyderabad-islamabad-saffron",
+      "from": "hyderabad",
+      "to": "islamabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1560,
+      "durationMinutes": 720,
+      "fare": 3750,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-karachi-crescent",
+      "from": "sukkur",
+      "to": "karachi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-karachi-saffron",
+      "from": "sukkur",
+      "to": "karachi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-hyderabad-crescent",
+      "from": "sukkur",
+      "to": "hyderabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-hyderabad-saffron",
+      "from": "sukkur",
+      "to": "hyderabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-multan-crescent",
+      "from": "sukkur",
+      "to": "multan",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-multan-saffron",
+      "from": "sukkur",
+      "to": "multan",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-faisalabad-crescent",
+      "from": "sukkur",
+      "to": "faisalabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-faisalabad-saffron",
+      "from": "sukkur",
+      "to": "faisalabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-lahore-crescent",
+      "from": "sukkur",
+      "to": "lahore",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-lahore-saffron",
+      "from": "sukkur",
+      "to": "lahore",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-rawalpindi-crescent",
+      "from": "sukkur",
+      "to": "rawalpindi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-rawalpindi-saffron",
+      "from": "sukkur",
+      "to": "rawalpindi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-islamabad-crescent",
+      "from": "sukkur",
+      "to": "islamabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 990,
+      "durationMinutes": 600,
+      "fare": 3050,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sukkur-islamabad-saffron",
+      "from": "sukkur",
+      "to": "islamabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1455,
+      "durationMinutes": 615,
+      "fare": 3300,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-karachi-crescent",
+      "from": "multan",
+      "to": "karachi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-karachi-saffron",
+      "from": "multan",
+      "to": "karachi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-hyderabad-crescent",
+      "from": "multan",
+      "to": "hyderabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-hyderabad-saffron",
+      "from": "multan",
+      "to": "hyderabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-sukkur-crescent",
+      "from": "multan",
+      "to": "sukkur",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-sukkur-saffron",
+      "from": "multan",
+      "to": "sukkur",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-faisalabad-crescent",
+      "from": "multan",
+      "to": "faisalabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-faisalabad-saffron",
+      "from": "multan",
+      "to": "faisalabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-lahore-crescent",
+      "from": "multan",
+      "to": "lahore",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-lahore-saffron",
+      "from": "multan",
+      "to": "lahore",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-rawalpindi-crescent",
+      "from": "multan",
+      "to": "rawalpindi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-rawalpindi-saffron",
+      "from": "multan",
+      "to": "rawalpindi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-islamabad-crescent",
+      "from": "multan",
+      "to": "islamabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "multan-islamabad-saffron",
+      "from": "multan",
+      "to": "islamabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-karachi-crescent",
+      "from": "faisalabad",
+      "to": "karachi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-karachi-saffron",
+      "from": "faisalabad",
+      "to": "karachi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-hyderabad-crescent",
+      "from": "faisalabad",
+      "to": "hyderabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-hyderabad-saffron",
+      "from": "faisalabad",
+      "to": "hyderabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-sukkur-crescent",
+      "from": "faisalabad",
+      "to": "sukkur",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-sukkur-saffron",
+      "from": "faisalabad",
+      "to": "sukkur",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-multan-crescent",
+      "from": "faisalabad",
+      "to": "multan",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-multan-saffron",
+      "from": "faisalabad",
+      "to": "multan",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-lahore-crescent",
+      "from": "faisalabad",
+      "to": "lahore",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-lahore-saffron",
+      "from": "faisalabad",
+      "to": "lahore",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-rawalpindi-crescent",
+      "from": "faisalabad",
+      "to": "rawalpindi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-rawalpindi-saffron",
+      "from": "faisalabad",
+      "to": "rawalpindi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-islamabad-crescent",
+      "from": "faisalabad",
+      "to": "islamabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "faisalabad-islamabad-saffron",
+      "from": "faisalabad",
+      "to": "islamabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-karachi-crescent",
+      "from": "lahore",
+      "to": "karachi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 990,
+      "durationMinutes": 600,
+      "fare": 3050,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-karachi-saffron",
+      "from": "lahore",
+      "to": "karachi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1455,
+      "durationMinutes": 615,
+      "fare": 3300,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-hyderabad-crescent",
+      "from": "lahore",
+      "to": "hyderabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-hyderabad-saffron",
+      "from": "lahore",
+      "to": "hyderabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-sukkur-crescent",
+      "from": "lahore",
+      "to": "sukkur",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-sukkur-saffron",
+      "from": "lahore",
+      "to": "sukkur",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-multan-crescent",
+      "from": "lahore",
+      "to": "multan",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-multan-saffron",
+      "from": "lahore",
+      "to": "multan",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-faisalabad-crescent",
+      "from": "lahore",
+      "to": "faisalabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-faisalabad-saffron",
+      "from": "lahore",
+      "to": "faisalabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-rawalpindi-crescent",
+      "from": "lahore",
+      "to": "rawalpindi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-rawalpindi-saffron",
+      "from": "lahore",
+      "to": "rawalpindi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-islamabad-crescent",
+      "from": "lahore",
+      "to": "islamabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "lahore-islamabad-saffron",
+      "from": "lahore",
+      "to": "islamabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-karachi-crescent",
+      "from": "rawalpindi",
+      "to": "karachi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 1095,
+      "durationMinutes": 705,
+      "fare": 3500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-karachi-saffron",
+      "from": "rawalpindi",
+      "to": "karachi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1560,
+      "durationMinutes": 720,
+      "fare": 3750,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-hyderabad-crescent",
+      "from": "rawalpindi",
+      "to": "hyderabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 990,
+      "durationMinutes": 600,
+      "fare": 3050,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-hyderabad-saffron",
+      "from": "rawalpindi",
+      "to": "hyderabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1455,
+      "durationMinutes": 615,
+      "fare": 3300,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-sukkur-crescent",
+      "from": "rawalpindi",
+      "to": "sukkur",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-sukkur-saffron",
+      "from": "rawalpindi",
+      "to": "sukkur",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-multan-crescent",
+      "from": "rawalpindi",
+      "to": "multan",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-multan-saffron",
+      "from": "rawalpindi",
+      "to": "multan",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-faisalabad-crescent",
+      "from": "rawalpindi",
+      "to": "faisalabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-faisalabad-saffron",
+      "from": "rawalpindi",
+      "to": "faisalabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-lahore-crescent",
+      "from": "rawalpindi",
+      "to": "lahore",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-lahore-saffron",
+      "from": "rawalpindi",
+      "to": "lahore",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-islamabad-crescent",
+      "from": "rawalpindi",
+      "to": "islamabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "rawalpindi-islamabad-saffron",
+      "from": "rawalpindi",
+      "to": "islamabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-karachi-crescent",
+      "from": "islamabad",
+      "to": "karachi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 1200,
+      "durationMinutes": 810,
+      "fare": 3950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-karachi-saffron",
+      "from": "islamabad",
+      "to": "karachi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1665,
+      "durationMinutes": 825,
+      "fare": 4200,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-hyderabad-crescent",
+      "from": "islamabad",
+      "to": "hyderabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 1095,
+      "durationMinutes": 705,
+      "fare": 3500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-hyderabad-saffron",
+      "from": "islamabad",
+      "to": "hyderabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1560,
+      "durationMinutes": 720,
+      "fare": 3750,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-sukkur-crescent",
+      "from": "islamabad",
+      "to": "sukkur",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 990,
+      "durationMinutes": 600,
+      "fare": 3050,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-sukkur-saffron",
+      "from": "islamabad",
+      "to": "sukkur",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1455,
+      "durationMinutes": 615,
+      "fare": 3300,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-multan-crescent",
+      "from": "islamabad",
+      "to": "multan",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 885,
+      "durationMinutes": 495,
+      "fare": 2600,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-multan-saffron",
+      "from": "islamabad",
+      "to": "multan",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1350,
+      "durationMinutes": 510,
+      "fare": 2850,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-faisalabad-crescent",
+      "from": "islamabad",
+      "to": "faisalabad",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 780,
+      "durationMinutes": 390,
+      "fare": 2150,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-faisalabad-saffron",
+      "from": "islamabad",
+      "to": "faisalabad",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1245,
+      "durationMinutes": 405,
+      "fare": 2400,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-lahore-crescent",
+      "from": "islamabad",
+      "to": "lahore",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 675,
+      "durationMinutes": 285,
+      "fare": 1700,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-lahore-saffron",
+      "from": "islamabad",
+      "to": "lahore",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1140,
+      "durationMinutes": 300,
+      "fare": 1950,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-rawalpindi-crescent",
+      "from": "islamabad",
+      "to": "rawalpindi",
+      "operatorId": "crescent",
+      "departureMinutes": 390,
+      "arrivalMinutes": 570,
+      "durationMinutes": 180,
+      "fare": 1250,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1B",
+        "2C",
+        "4A",
+        "7D",
+        "9B"
+      ],
+      "dataStatus": "demo"
+    },
+    {
+      "id": "islamabad-rawalpindi-saffron",
+      "from": "islamabad",
+      "to": "rawalpindi",
+      "operatorId": "saffron",
+      "departureMinutes": 840,
+      "arrivalMinutes": 1035,
+      "durationMinutes": 195,
+      "fare": 1500,
+      "seatLayoutId": "coach-40",
+      "unavailableSeats": [
+        "1A",
+        "3C",
+        "5D",
+        "8B"
+      ],
+      "dataStatus": "demo"
+    }
+  ],
+  "profile": {
+    "name": "Guest traveller",
+    "cityId": "karachi",
+    "initials": "GT",
+    "dataStatus": "demo"
+  },
+  "history": [
+    {
+      "id": "sample-history-1",
+      "from": "north",
+      "to": "dha",
+      "date": "2026-01-12T09:00:00.000Z",
+      "dataStatus": "demo"
+    },
+    {
+      "id": "sample-history-2",
+      "from": "clifton",
+      "to": "saddar",
+      "date": "2026-01-10T11:00:00.000Z",
+      "dataStatus": "demo"
+    }
+  ],
+  "featuredPairs": [
+    {
+      "from": "north",
+      "to": "dha",
+      "dataStatus": "demo"
+    },
+    {
+      "from": "clifton",
+      "to": "malir",
+      "dataStatus": "demo"
+    },
+    {
+      "from": "gulshan",
+      "to": "saddar",
+      "dataStatus": "demo"
+    }
+  ],
+  "district": {
+    "name": "Karachi Demo District",
+    "width": 960,
+    "height": 600,
+    "roads": [
+      {
+        "points": [
+          [
+            0,
+            65
+          ],
+          [
+            960,
+            65
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            0,
+            125
+          ],
+          [
+            960,
+            125
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            0,
+            215
+          ],
+          [
+            960,
+            215
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            0,
+            310
+          ],
+          [
+            960,
+            310
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            0,
+            405
+          ],
+          [
+            960,
+            405
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            0,
+            485
+          ],
+          [
+            960,
+            485
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            0,
+            555
+          ],
+          [
+            960,
+            555
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            65,
+            0
+          ],
+          [
+            65,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            125,
+            0
+          ],
+          [
+            125,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            155,
+            0
+          ],
+          [
+            155,
+            600
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            220,
+            0
+          ],
+          [
+            220,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            290,
+            0
+          ],
+          [
+            290,
+            600
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            365,
+            0
+          ],
+          [
+            365,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            440,
+            0
+          ],
+          [
+            440,
+            600
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            510,
+            0
+          ],
+          [
+            510,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            575,
+            0
+          ],
+          [
+            575,
+            600
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            655,
+            0
+          ],
+          [
+            655,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            730,
+            0
+          ],
+          [
+            730,
+            600
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            790,
+            0
+          ],
+          [
+            790,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            845,
+            0
+          ],
+          [
+            845,
+            600
+          ]
+        ],
+        "major": true,
+        "dataStatus": "demo"
+      },
+      {
+        "points": [
+          [
+            915,
+            0
+          ],
+          [
+            915,
+            600
+          ]
+        ],
+        "major": false,
+        "dataStatus": "demo"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Garden Park",
+        "points": [
+          [
+            225,
+            70
+          ],
+          [
+            355,
+            70
+          ],
+          [
+            355,
+            113
+          ],
+          [
+            225,
+            113
+          ]
+        ],
+        "dataStatus": "demo"
+      },
+      {
+        "name": "Civic Gardens",
+        "points": [
+          [
+            585,
+            222
+          ],
+          [
+            720,
+            222
+          ],
+          [
+            720,
+            295
+          ],
+          [
+            585,
+            295
+          ]
+        ],
+        "dataStatus": "demo"
+      },
+      {
+        "name": "South Park",
+        "points": [
+          [
+            300,
+            415
+          ],
+          [
+            430,
+            415
+          ],
+          [
+            430,
+            475
+          ],
+          [
+            300,
+            475
+          ]
+        ],
+        "dataStatus": "demo"
+      },
+      {
+        "name": "University Green",
+        "points": [
+          [
+            745,
+            70
+          ],
+          [
+            830,
+            70
+          ],
+          [
+            830,
+            114
+          ],
+          [
+            745,
+            114
+          ]
+        ],
+        "dataStatus": "demo"
+      }
+    ],
+    "water": [
+      {
+        "points": [
+          [
+            925,
+            0
+          ],
+          [
+            960,
+            0
+          ],
+          [
+            960,
+            600
+          ],
+          [
+            925,
+            600
+          ],
+          [
+            940,
+            420
+          ],
+          [
+            923,
+            210
+          ]
+        ],
+        "dataStatus": "demo"
+      }
+    ],
+    "labels": [
+      {
+        "name": "NORTH DISTRICT",
+        "point": [
+          180,
+          195
+        ],
+        "dataStatus": "demo"
+      },
+      {
+        "name": "CIVIC QUARTER",
+        "point": [
+          585,
+          360
+        ],
+        "dataStatus": "demo"
+      },
+      {
+        "name": "SOUTH DISTRICT",
+        "point": [
+          165,
+          545
+        ],
+        "dataStatus": "demo"
+      },
+      {
+        "name": "GARDEN PARK",
+        "point": [
+          240,
+          96
+        ],
+        "dataStatus": "demo"
+      }
+    ],
+    "dataStatus": "demo"
+  },
+  "dataStatus": "demo"
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "terminal_id": "karachi_daewoo_sohrab_goth",
+    "name": "Daewoo Express Karachi Terminal - Sohrab Goth",
+    "city": "Karachi",
+    "address": "Scheme #33, Main Super Highway, near PSO Petrol Pump, Sohrab Goth, Karachi, Pakistan",
+    "phone": "021-6830082",
+    "operator_ids": [
+      "daewoo"
+    ],
+    "sources": [
+      "daewoo_terminals",
+      "daewoo_khi_hyd"
+    ],
+    "notes": "Official Daewoo terminal listing."
+  },
+  {
+    "terminal_id": "karachi_daewoo_taj_complex",
+    "name": "Daewoo Express Karachi City Boarding Point - Taj Complex",
+    "city": "Karachi",
+    "address": "Gulshan-e-Zahoor, Taj Complex, Lines near Ali Raza Imam Bargah, M.A. Jinnah Road, Karachi, Pakistan",
+    "phone": "021-32793295",
+    "operator_ids": [
+      "daewoo"
+    ],
+    "sources": [
+      "daewoo_terminals",
+      "daewoo_khi_hyd"
+    ],
+    "notes": "Official Daewoo terminals page lists this city terminal; route availability may vary."
+  },
+  {
+    "terminal_id": "hyderabad_daewoo_latifabad",
+    "name": "Daewoo Express Hyderabad Terminal - Latifabad Unit 7",
+    "city": "Hyderabad",
+    "address": "Plot # A-21, Block-C, Unit #7, Autobahn Road, Latifabad, Hyderabad, Pakistan",
+    "phone": "022-3821608",
+    "operator_ids": [
+      "daewoo"
+    ],
+    "sources": [
+      "daewoo_terminals",
+      "daewoo_khi_hyd"
+    ],
+    "notes": "Official Daewoo terminal listing."
+  },
+  {
+    "terminal_id": "karachi_bus_terminal_sohrab_goth",
+    "name": "Karachi Bus Terminal (Meri Manzil / KBT)",
+    "city": "Karachi",
+    "address": "Sector 1-B, Gulzar-e-Hijri, KDA Scheme 33, Main Super Highway, Sohrab Goth, Karachi, Pakistan",
+    "phone": "+92 21 3636-4142; +92 21 3636-4143",
+    "operator_ids": [
+      "unassigned_terminal_services"
+    ],
+    "sources": [
+      "merimanzil_tando_adam"
+    ],
+    "notes": "Meri Manzil listing; terminal operates 24/7, ticket counter listed 10 AM–8 PM."
+  }
+]
