@@ -41,7 +41,7 @@ The ticket preview and downloadable A4 PDF use the same booking-derived ticket d
 
 ## Deployment
 
-Static hosting must serve `index.html` for application routes such as `/login`, `/signup`, and `/bookings`. Configure any optional reverse-geocoding endpoint before starting or building Vite, and follow that provider’s terms and privacy requirements.
+Static hosting must serve the SPA entry for application routes such as `/login`, `/signup`, and `/bookings`. Configure any optional reverse-geocoding endpoint before starting or building Vite, and follow that provider’s terms and privacy requirements.
 
 ### Vercel settings
 
@@ -54,6 +54,14 @@ Static hosting must serve `index.html` for application routes such as `/login`, 
 - Optional environment variable: `VITE_REVERSE_GEOCODE_URL` (a public endpoint URL, never a secret)
 
 `vercel.json` sends application paths to the built SPA entry point. Vercel’s HTTPS deployment satisfies the browser secure-context requirement for Geolocation; visitors still need to allow location access. Local storage is isolated by browser origin, so accounts and bookings created on localhost do not transfer to the Vercel domain.
+
+### GitHub Pages settings
+
+The `main` branch workflow at `.github/workflows/deploy.yml` installs dependencies with `npm ci`, runs `npm test`, builds with `npm run build`, then deploys `dist/` with the official GitHub Pages Actions. Vite uses `/CommutePlus/` when running in GitHub Actions, while local development and Vercel builds remain rooted at `/`. `public/404.html` restores deep links before React Router starts, so existing routes can be opened or refreshed on GitHub Pages.
+
+To enable Pages for the repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**. Then check the Actions tab for the `Deploy CommutePlus to GitHub Pages` workflow. Do not treat the site as live until its deploy job succeeds.
+
+Expected GitHub Pages URL: `https://hammas-akhtar.github.io/CommutePlus/`. GitHub Pages is HTTPS, which permits the browser Geolocation API when a visitor grants permission. Local storage is origin-specific: accounts and bookings from localhost or Vercel must be created again on the GitHub Pages origin.
 
 ## Data and code
 

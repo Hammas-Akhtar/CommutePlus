@@ -3,6 +3,9 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+  // GitHub Pages serves this project below the repository name. Keep local
+  // development and the existing Vercel deployment at the origin root.
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/CommutePlus/' : '/',
   plugins: [react(), tailwindcss()],
   build: {
     rollupOptions: {

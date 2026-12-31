@@ -4,8 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#062f50" />
-    <link rel="icon" type="image/svg+xml" href="/brand/symbol-simple-colour.svg" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%brand/symbol-simple-colour.svg" />
     <title>CommutePlus — Smarter Routes, Easier Journeys</title>
+    <script>
+      (() => {
+        const basePath = '/CommutePlus';
+        const route = new URLSearchParams(window.location.search).get('gh-pages-redirect');
+        if (!route || !route.startsWith('/') || route.includes('\\')) return;
+        const target = new URL(basePath + route, window.location.origin);
+        if (target.origin === window.location.origin &&
+            (target.pathname === basePath || target.pathname.startsWith(basePath + '/'))) {
+          window.history.replaceState(null, '', target.pathname + target.search + target.hash);
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CommutePlus</title>
+  </head>
+  <body>
+    <script>
+      (() => {
+        const basePath = '/CommutePlus';
+        const path = window.location.pathname;
+        if (path !== basePath && !path.startsWith(basePath + '/')) return;
+        const route = (path.slice(basePath.length) || '/') + window.location.search + window.location.hash;
+        window.location.replace(basePath + '/?gh-pages-redirect=' + encodeURIComponent(route));
+      })();
+    </script>
+  </body>
+</html>

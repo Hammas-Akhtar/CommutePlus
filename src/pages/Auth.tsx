@@ -40,7 +40,7 @@ function AuthCard({ kind }: { kind: FormKind }) {
   };
   return <motion.section className="auth-card" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}
     transition={{ duration: .24 }}>
-    <img className="auth-logo" src="/brand/commuteplus-horizontal.svg" alt="CommutePlus"/>
+    <img className="auth-logo" src={import.meta.env.BASE_URL + 'brand/commuteplus-horizontal.svg'} alt="CommutePlus"/>
     <div className="auth-heading"><span className="eyebrow">{isSignup ? 'YOUR JOURNEYS, TOGETHER' : 'WELCOME BACK'}</span>
       <h1>{isSignup ? 'Create your account' : 'Log in to CommutePlus'}</h1>
       <p>{isSignup ? 'Save your preferences and keep your journeys in one place.' : 'Sign in to continue to your journeys and bookings.'}</p>

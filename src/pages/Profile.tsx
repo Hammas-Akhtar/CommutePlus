@@ -100,7 +100,7 @@ export function Help() {
 
 export function Welcome() {
   return <><PageHeading title="Welcome to CommutePlus"/>
-    <section className="panel welcome-panel"><img src="/brand/symbol-simple-colour.svg" alt="CommutePlus symbol"/>
+    <section className="panel welcome-panel"><img src={import.meta.env.BASE_URL + 'brand/symbol-simple-colour.svg'} alt="CommutePlus symbol"/>
       <h2>Smarter Routes, Easier Journeys</h2><p className="muted">Explore local journeys and intercity connections across Pakistan.</p>
       <Link className="primary-button" to="/">Get started <ChevronRight size={17}/></Link></section></>;
 }

@@ -44,7 +44,7 @@ export function TicketDocument({ ticket: t }: { ticket: TicketData }) {
           case 'text': return <text key={i} x={item.x} y={item.y} fill={item.color}
             fontFamily="Arial, Helvetica, sans-serif" fontSize={item.size * 25.4 / 72}
             fontWeight={item.bold ? 700 : 400} textAnchor={item.anchor}>{item.value}</text>;
-          case 'logo': return <image key={i} href="/brand/commuteplus-horizontal.svg" x={item.x} y={item.y}
+          case 'logo': return <image key={i} href={import.meta.env.BASE_URL + 'brand/commuteplus-horizontal.svg'} x={item.x} y={item.y}
             width={item.w} height={item.h}/>;
           case 'qr': return <svg key={i} x={item.x} y={item.y} width={item.w} height={item.w}
             viewBox={'0 0 ' + layout.qr.size + ' ' + layout.qr.size} shapeRendering="crispEdges">

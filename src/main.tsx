@@ -24,7 +24,7 @@ import './ticket.css';
 import './auth.css';
 
 function App() {
-  return <BrowserRouter><BookingProvider><Routes>
+  return <BrowserRouter basename={import.meta.env.BASE_URL}><BookingProvider><Routes>
     <Route element={<GuestGate/>}>
       <Route element={<AuthLayout/>}>
         <Route path="login" element={<LoginPage/>}/>

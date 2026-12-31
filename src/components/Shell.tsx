@@ -59,7 +59,7 @@ export function Shell() {
   return <MotionConfig reducedMotion={preferences.motion ? 'user' : 'always'}>
     <header className="site-header" ref={header}>
       <div className="header-inner">
-        <Link to="/" className="brand" aria-label="CommutePlus home" onClick={() => setMenuOpen(false)}><img src="/brand/commuteplus-horizontal.svg" alt="CommutePlus"/></Link>
+        <Link to="/" className="brand" aria-label="CommutePlus home" onClick={() => setMenuOpen(false)}><img src={import.meta.env.BASE_URL + 'brand/commuteplus-horizontal.svg'} alt="CommutePlus"/></Link>
         <nav ref={navigation} id="primary-navigation" className={'primary-nav ' + (menuOpen ? 'menu-open' : '')} aria-label="Main navigation">
           {navItems.map(({ to, label, Icon }) => {
             const active = to === '/local' ? localActive : to === '/intercity' ? intercityActive :

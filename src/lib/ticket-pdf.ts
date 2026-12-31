@@ -9,7 +9,7 @@ async function loadLogo(): Promise<Logo> {
   await new Promise<void>((resolve, reject) => {
     image.onload = () => resolve();
     image.onerror = () => reject(new Error('The ticket logo could not be loaded.'));
-    image.src = '/brand/commuteplus-horizontal.svg';
+    image.src = import.meta.env.BASE_URL + 'brand/commuteplus-horizontal.svg';
   });
   const canvas = document.createElement('canvas');
   canvas.width = 1400;
